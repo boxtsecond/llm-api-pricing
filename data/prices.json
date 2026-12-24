@@ -1,0 +1,2237 @@
+{
+  "schema_version": 1,
+  "source": {
+    "name": "LLMPrice — AI Inference Market",
+    "url_en": "https://www.llmprice.site/en",
+    "url_zh": "https://www.llmprice.site/",
+    "methodology_en": "https://www.llmprice.site/en/methodology",
+    "methodology_zh": "https://www.llmprice.site/methodology",
+    "license": "CC-BY-4.0"
+  },
+  "latest_quote_date": "2026-12-24T04:23:25+08:00",
+  "fx_reference": {
+    "base_currency": "USD",
+    "quote_currency": "CNY",
+    "rate": "6.7081",
+    "published_at": "2026-12-23T01:15:00Z"
+  },
+  "reference_workloads": {
+    "text": "1 request: 10,000 input tokens + 1,000 output tokens (peak/list price)",
+    "image": "1 request: 1 generated image",
+    "video": "1 request: 5s, 720p, 24fps, 16:9, text-to-video, silent"
+  },
+  "model_count": 75,
+  "models": [
+    {
+      "id": "model-quote-claude-fable-5-2-ffe9eded024c",
+      "name": "Claude Fable 5.2",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 100,
+      "channel_count": 61,
+      "official_channel_count": 1,
+      "relay_channel_count": 60,
+      "latest_quote_date": "2026-12-14T20:59:45+08:00",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.120000",
+        "input_per_1m_tokens": "8",
+        "output_per_1m_tokens": "40",
+        "provider": "Anthropic",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.002860",
+        "input_per_1m_tokens": "0.19",
+        "output_per_1m_tokens": "0.96",
+        "provider": "XINGYI API · Claude 高缓存",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-claude-fable-5-2-ffe9eded024c",
+        "en": "https://www.llmprice.site/en/models/model-quote-claude-fable-5-2-ffe9eded024c"
+      }
+    },
+    {
+      "id": "model-quote-claude-opus-5-4879074d1ddf",
+      "name": "Claude Opus 5",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 99,
+      "channel_count": 61,
+      "official_channel_count": 1,
+      "relay_channel_count": 60,
+      "latest_quote_date": "2026-12-22",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.075000",
+        "input_per_1m_tokens": "5",
+        "output_per_1m_tokens": "25",
+        "provider": "Anthropic",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.001950",
+        "input_per_1m_tokens": "0.13",
+        "output_per_1m_tokens": "0.65",
+        "provider": "XTXTokenMirror · 第三方逆向渠道",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-claude-opus-5-4879074d1ddf",
+        "en": "https://www.llmprice.site/en/models/model-quote-claude-opus-5-4879074d1ddf"
+      }
+    },
+    {
+      "id": "model-quote-gpt-6-astra-4620d53d3694",
+      "name": "GPT-6 Astra",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 98,
+      "channel_count": 62,
+      "official_channel_count": 1,
+      "relay_channel_count": 61,
+      "latest_quote_date": "2026-12-23",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.150000",
+        "input_per_1m_tokens": "10",
+        "output_per_1m_tokens": "50",
+        "provider": "OpenAI",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.001050",
+        "input_per_1m_tokens": "0.07",
+        "output_per_1m_tokens": "0.35",
+        "provider": "XTXTokenMirror · 官方订阅渠道",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-gpt-6-astra-4620d53d3694",
+        "en": "https://www.llmprice.site/en/models/model-quote-gpt-6-astra-4620d53d3694"
+      }
+    },
+    {
+      "id": "model-quote-gpt-6-1-sol-9859f225e75f",
+      "name": "GPT-6.1 Sol",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 97,
+      "channel_count": 64,
+      "official_channel_count": 1,
+      "relay_channel_count": 63,
+      "latest_quote_date": "2026-12-23",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.030000",
+        "input_per_1m_tokens": "2",
+        "output_per_1m_tokens": "10",
+        "provider": "OpenAI · 官方国际站",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000170",
+        "input_per_1m_tokens": "0.01",
+        "output_per_1m_tokens": "0.07",
+        "provider": "XTXTokenMirror · 官方订阅渠道",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-gpt-6-1-sol-9859f225e75f",
+        "en": "https://www.llmprice.site/en/models/model-quote-gpt-6-1-sol-9859f225e75f"
+      }
+    },
+    {
+      "id": "model-quote-gpt-6-luna-274adc88c342",
+      "name": "GPT-6 Luna",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 96,
+      "channel_count": 62,
+      "official_channel_count": 1,
+      "relay_channel_count": 61,
+      "latest_quote_date": "2026-12-23",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.001500",
+        "input_per_1m_tokens": "0.1",
+        "output_per_1m_tokens": "0.5",
+        "provider": "OpenAI · 官方国际站",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000055",
+        "input_per_1m_tokens": "0.005",
+        "output_per_1m_tokens": "0.005",
+        "provider": "云雾AI · 特价codex",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-30"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-gpt-6-luna-274adc88c342",
+        "en": "https://www.llmprice.site/en/models/model-quote-gpt-6-luna-274adc88c342"
+      }
+    },
+    {
+      "id": "model-quote-claude-sonnet-5-5-87d5a61c63c7",
+      "name": "Claude Sonnet 5.5",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 95,
+      "channel_count": 63,
+      "official_channel_count": 1,
+      "relay_channel_count": 62,
+      "latest_quote_date": "2026-12-23",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.030000",
+        "input_per_1m_tokens": "2",
+        "output_per_1m_tokens": "10",
+        "provider": "Anthropic · 官方国际站",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000900",
+        "input_per_1m_tokens": "0.06",
+        "output_per_1m_tokens": "0.3",
+        "provider": "Kun-Api · bugkiro",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-claude-sonnet-5-5-87d5a61c63c7",
+        "en": "https://www.llmprice.site/en/models/model-quote-claude-sonnet-5-5-87d5a61c63c7"
+      }
+    },
+    {
+      "id": "model-quote-claude-opus-5-5-52e1850acdda",
+      "name": "Claude Opus 5.5",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 94,
+      "channel_count": 64,
+      "official_channel_count": 1,
+      "relay_channel_count": 63,
+      "latest_quote_date": "2026-12-23",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.060000",
+        "input_per_1m_tokens": "4",
+        "output_per_1m_tokens": "20",
+        "provider": "Anthropic · 官方国际站",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.001520",
+        "input_per_1m_tokens": "0.1",
+        "output_per_1m_tokens": "0.52",
+        "provider": "XTXTokenMirror · 第三方逆向渠道",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-claude-opus-5-5-52e1850acdda",
+        "en": "https://www.llmprice.site/en/models/model-quote-claude-opus-5-5-52e1850acdda"
+      }
+    },
+    {
+      "id": "model-quote-claude-haiku-5-5-97040f8ec1d0",
+      "name": "Claude Haiku 5.5",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 93,
+      "channel_count": 61,
+      "official_channel_count": 1,
+      "relay_channel_count": 60,
+      "latest_quote_date": "2026-12-23",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.001500",
+        "input_per_1m_tokens": "0.1",
+        "output_per_1m_tokens": "0.5",
+        "provider": "Anthropic · 官方国际站",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000130",
+        "input_per_1m_tokens": "0.01",
+        "output_per_1m_tokens": "0.03",
+        "provider": "YeToken · F3-无缓Kiro",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-18"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-claude-haiku-5-5-97040f8ec1d0",
+        "en": "https://www.llmprice.site/en/models/model-quote-claude-haiku-5-5-97040f8ec1d0"
+      }
+    },
+    {
+      "id": "model-quote-gemini-4-carbon-fd340c10a676",
+      "name": "Gemini 4 Carbon",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 92,
+      "channel_count": 62,
+      "official_channel_count": 0,
+      "relay_channel_count": 62,
+      "latest_quote_date": "2026-12-24",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.001200",
+        "input_per_1m_tokens": "0.08",
+        "output_per_1m_tokens": "0.4",
+        "provider": "XTXTokenMirror · 官方订阅渠道",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-gemini-4-carbon-fd340c10a676",
+        "en": "https://www.llmprice.site/en/models/model-quote-gemini-4-carbon-fd340c10a676"
+      }
+    },
+    {
+      "id": "model-quote-gemini-4-argon-cccda73bc7f5",
+      "name": "Gemini 4 Argon",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 91,
+      "channel_count": 63,
+      "official_channel_count": 2,
+      "relay_channel_count": 61,
+      "latest_quote_date": "2026-12-23",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.030000",
+        "input_per_1m_tokens": "2",
+        "output_per_1m_tokens": "10",
+        "provider": "Google · 官方国际站",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.001200",
+        "input_per_1m_tokens": "0.08",
+        "output_per_1m_tokens": "0.4",
+        "provider": "XTXTokenMirror · 官方订阅渠道",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-gemini-4-argon-cccda73bc7f5",
+        "en": "https://www.llmprice.site/en/models/model-quote-gemini-4-argon-cccda73bc7f5"
+      }
+    },
+    {
+      "id": "model-quote-gemini-3-8-flash-27eb418f2f06",
+      "name": "Gemini 3.8 Flash",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 90,
+      "channel_count": 63,
+      "official_channel_count": 2,
+      "relay_channel_count": 61,
+      "latest_quote_date": "2026-12-23",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.011250",
+        "input_per_1m_tokens": "0.75",
+        "output_per_1m_tokens": "3.75",
+        "provider": "Google Gemini API",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000880",
+        "input_per_1m_tokens": "0.06",
+        "output_per_1m_tokens": "0.28",
+        "provider": "OpenLux · Anti-Gemini-1",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-30"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-gemini-3-8-flash-27eb418f2f06",
+        "en": "https://www.llmprice.site/en/models/model-quote-gemini-3-8-flash-27eb418f2f06"
+      }
+    },
+    {
+      "id": "model-quote-gemini-3-1-pro-10ccaac64160",
+      "name": "Gemini 3.1 Pro",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 89,
+      "channel_count": 60,
+      "official_channel_count": 2,
+      "relay_channel_count": 58,
+      "latest_quote_date": "2026-12-23",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.032000",
+        "input_per_1m_tokens": "2",
+        "output_per_1m_tokens": "12",
+        "provider": "Google AI",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.001280",
+        "input_per_1m_tokens": "0.08",
+        "output_per_1m_tokens": "0.48",
+        "provider": "XTXTokenMirror · 官方订阅渠道",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-gemini-3-1-pro-10ccaac64160",
+        "en": "https://www.llmprice.site/en/models/model-quote-gemini-3-1-pro-10ccaac64160"
+      }
+    },
+    {
+      "id": "model-quote-grok-4-7-c6643f05d2ef",
+      "name": "Grok 4.7",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 88,
+      "channel_count": 62,
+      "official_channel_count": 1,
+      "relay_channel_count": 61,
+      "latest_quote_date": "2026-12-23",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.026000",
+        "input_per_1m_tokens": "2",
+        "output_per_1m_tokens": "6",
+        "provider": "xAI · 官方国际站",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000120",
+        "input_per_1m_tokens": "0.01",
+        "output_per_1m_tokens": "0.02",
+        "provider": "A6API · EWOI-AI",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-grok-4-7-c6643f05d2ef",
+        "en": "https://www.llmprice.site/en/models/model-quote-grok-4-7-c6643f05d2ef"
+      }
+    },
+    {
+      "id": "model-quote-deepseek-v4-pro-9d7c36fd7553",
+      "name": "DeepSeek V4 Pro",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 87,
+      "channel_count": 61,
+      "official_channel_count": 1,
+      "relay_channel_count": 60,
+      "latest_quote_date": "2026-12-24",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.008580",
+        "input_per_1m_tokens": "0.66",
+        "output_per_1m_tokens": "1.98",
+        "provider": "DeepSeek",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000120",
+        "input_per_1m_tokens": "0.01",
+        "output_per_1m_tokens": "0.02",
+        "provider": "高效中转站 · 福利分组2",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-deepseek-v4-pro-9d7c36fd7553",
+        "en": "https://www.llmprice.site/en/models/model-quote-deepseek-v4-pro-9d7c36fd7553"
+      }
+    },
+    {
+      "id": "model-quote-deepseek-v4-1-flash-3ce75099922c",
+      "name": "DeepSeek V4.1 Flash",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 86,
+      "channel_count": 61,
+      "official_channel_count": 0,
+      "relay_channel_count": 61,
+      "latest_quote_date": "2026-12-24",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000130",
+        "input_per_1m_tokens": "0.01",
+        "output_per_1m_tokens": "0.03",
+        "provider": "高效中转站 · 福利分组2",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-deepseek-v4-1-flash-3ce75099922c",
+        "en": "https://www.llmprice.site/en/models/model-quote-deepseek-v4-1-flash-3ce75099922c"
+      }
+    },
+    {
+      "id": "model-quote-kimi-k3-0f328d21d624",
+      "name": "Kimi K3",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 85,
+      "channel_count": 62,
+      "official_channel_count": 2,
+      "relay_channel_count": 60,
+      "latest_quote_date": "2026-12-23",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.045000",
+        "input_per_1m_tokens": "3",
+        "output_per_1m_tokens": "15",
+        "provider": "Moonshot AI · 官方国际站",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000320",
+        "input_per_1m_tokens": "0.02",
+        "output_per_1m_tokens": "0.12",
+        "provider": "A6API · Nv",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-kimi-k3-0f328d21d624",
+        "en": "https://www.llmprice.site/en/models/model-quote-kimi-k3-0f328d21d624"
+      }
+    },
+    {
+      "id": "model-quote-glm-5-3-139521ae8e80",
+      "name": "GLM-5.3",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 84,
+      "channel_count": 62,
+      "official_channel_count": 1,
+      "relay_channel_count": 61,
+      "latest_quote_date": "2026-12-23",
+      "official_best": {
+        "currency": "CNY",
+        "reference_cost": "0.108000",
+        "input_per_1m_tokens": "8",
+        "output_per_1m_tokens": "28",
+        "provider": "智谱开放平台 · 官方国内站",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000756",
+        "input_per_1m_tokens": "0.056",
+        "output_per_1m_tokens": "0.196",
+        "provider": "Jasper · DeepSeek",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-12-20"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-glm-5-3-139521ae8e80",
+        "en": "https://www.llmprice.site/en/models/model-quote-glm-5-3-139521ae8e80"
+      }
+    },
+    {
+      "id": "model-deepseek",
+      "name": "DeepSeek",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 70,
+      "channel_count": 1,
+      "official_channel_count": 1,
+      "relay_channel_count": 0,
+      "latest_quote_date": "2026-11-11",
+      "official_best": {
+        "currency": "CNY",
+        "reference_cost": "0.028000",
+        "input_per_1m_tokens": "2",
+        "output_per_1m_tokens": "8",
+        "provider": "DeepSeek",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-11"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.028000",
+        "input_per_1m_tokens": "2",
+        "output_per_1m_tokens": "8",
+        "provider": "DeepSeek",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-11"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-deepseek",
+        "en": "https://www.llmprice.site/en/models/model-deepseek"
+      }
+    },
+    {
+      "id": "model-deepseek-hosted",
+      "name": "DeepSeek（火山托管）",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 70,
+      "channel_count": 1,
+      "official_channel_count": 1,
+      "relay_channel_count": 0,
+      "latest_quote_date": "2026-11-11",
+      "official_best": {
+        "currency": "CNY",
+        "reference_cost": "0.028000",
+        "input_per_1m_tokens": "2",
+        "output_per_1m_tokens": "8",
+        "provider": "火山方舟 · 方舟官方 API",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-11"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.028000",
+        "input_per_1m_tokens": "2",
+        "output_per_1m_tokens": "8",
+        "provider": "火山方舟 · 方舟官方 API",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-11"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-deepseek-hosted",
+        "en": "https://www.llmprice.site/en/models/model-deepseek-hosted"
+      }
+    },
+    {
+      "id": "model-auto-aebb371dff01c8d85d5e",
+      "name": "claude-opus-5-5",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 65,
+      "channel_count": 81,
+      "official_channel_count": 0,
+      "relay_channel_count": 81,
+      "latest_quote_date": "2026-12-24T04:23:25+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.001800",
+        "input_per_1m_tokens": "0.12",
+        "output_per_1m_tokens": "0.6",
+        "provider": "可乐AI · claude-kiro-超低价版(80缓)",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-12-24T04:21:45+08:00"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-auto-aebb371dff01c8d85d5e",
+        "en": "https://www.llmprice.site/en/models/model-auto-aebb371dff01c8d85d5e"
+      }
+    },
+    {
+      "id": "model-glm",
+      "name": "智谱 GLM 文本",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 60,
+      "channel_count": 1,
+      "official_channel_count": 1,
+      "relay_channel_count": 0,
+      "latest_quote_date": "2026-11-11",
+      "official_best": {
+        "currency": "CNY",
+        "reference_cost": "0.044000",
+        "input_per_1m_tokens": "3",
+        "output_per_1m_tokens": "14",
+        "provider": "智谱 AI · 智谱开放平台",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-11"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.044000",
+        "input_per_1m_tokens": "3",
+        "output_per_1m_tokens": "14",
+        "provider": "智谱 AI · 智谱开放平台",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-11"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-glm",
+        "en": "https://www.llmprice.site/en/models/model-glm"
+      }
+    },
+    {
+      "id": "model-glm-hosted",
+      "name": "GLM（千帆托管）",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 60,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 0,
+      "latest_quote_date": "2026-12-15",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.108000",
+        "input_per_1m_tokens": "8",
+        "output_per_1m_tokens": "28",
+        "provider": "百度千帆 · 千帆托管第三方",
+        "source_kind": "other",
+        "is_estimated": false,
+        "updated_at": "2026-12-15"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-glm-hosted",
+        "en": "https://www.llmprice.site/en/models/model-glm-hosted"
+      }
+    },
+    {
+      "id": "model-claude-relay",
+      "name": "Claude（中转锚点）",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 0,
+      "channel_count": 80,
+      "official_channel_count": 0,
+      "relay_channel_count": 80,
+      "latest_quote_date": "2026-12-24T04:23:25+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000900",
+        "input_per_1m_tokens": "0.06",
+        "output_per_1m_tokens": "0.3",
+        "provider": "可乐AI · claude-kiro-超低价版(80缓)",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-12-24T04:21:45+08:00"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-claude-relay",
+        "en": "https://www.llmprice.site/en/models/model-claude-relay"
+      }
+    },
+    {
+      "id": "model-doubao-seed",
+      "name": "豆包 doubao-seed 文本",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 1,
+      "relay_channel_count": 0,
+      "latest_quote_date": "2026-12-15",
+      "official_best": {
+        "currency": "CNY",
+        "reference_cost": "0.010700",
+        "input_per_1m_tokens": "0.8",
+        "output_per_1m_tokens": "2.7",
+        "provider": "火山方舟 · 方舟官方 API",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-11"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.010700",
+        "input_per_1m_tokens": "0.8",
+        "output_per_1m_tokens": "2.7",
+        "provider": "火山方舟 · 方舟官方 API",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-11"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-doubao-seed",
+        "en": "https://www.llmprice.site/en/models/model-doubao-seed"
+      }
+    },
+    {
+      "id": "model-ernie",
+      "name": "百度 ERNIE 文本",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 0,
+      "latest_quote_date": "2026-12-15",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.028000",
+        "input_per_1m_tokens": "2",
+        "output_per_1m_tokens": "8",
+        "provider": "百度千帆 · 千帆 ERNIE 自营",
+        "source_kind": "other",
+        "is_estimated": false,
+        "updated_at": "2026-12-15"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-ernie",
+        "en": "https://www.llmprice.site/en/models/model-ernie"
+      }
+    },
+    {
+      "id": "model-quote-gpt-image-2-image-a2ab615e378e",
+      "name": "GPT Image 2",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 39,
+      "channel_count": 13,
+      "official_channel_count": 0,
+      "relay_channel_count": 13,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.030000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "boxying · codex_plus号池",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-gpt-image-2-image-a2ab615e378e",
+        "en": "https://www.llmprice.site/en/models/model-quote-gpt-image-2-image-a2ab615e378e"
+      }
+    },
+    {
+      "id": "model-quote-nano-banana-pro-image-de1b2d0e48f8",
+      "name": "Nano Banana Pro",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 38,
+      "channel_count": 4,
+      "official_channel_count": 1,
+      "relay_channel_count": 3,
+      "latest_quote_date": "2026-11-13",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.134000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "Google AI",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "USD",
+        "reference_cost": "0.050000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "secure-skill",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-nano-banana-pro-image-de1b2d0e48f8",
+        "en": "https://www.llmprice.site/en/models/model-quote-nano-banana-pro-image-de1b2d0e48f8"
+      }
+    },
+    {
+      "id": "model-quote-nano-banana-2-image-365a30ed0734",
+      "name": "Nano Banana 2",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 37,
+      "channel_count": 4,
+      "official_channel_count": 1,
+      "relay_channel_count": 3,
+      "latest_quote_date": "2026-11-13",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.067000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "Google AI",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "USD",
+        "reference_cost": "0.040000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "secure-skill",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-nano-banana-2-image-365a30ed0734",
+        "en": "https://www.llmprice.site/en/models/model-quote-nano-banana-2-image-365a30ed0734"
+      }
+    },
+    {
+      "id": "model-quote-doubao-seedream-5-0-260128-image-fefdcf24ebb1",
+      "name": "doubao-seedream-5-0-260128",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 36,
+      "channel_count": 4,
+      "official_channel_count": 0,
+      "relay_channel_count": 4,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.030000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "RunAPI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-doubao-seedream-5-0-260128-image-fefdcf24ebb1",
+        "en": "https://www.llmprice.site/en/models/model-quote-doubao-seedream-5-0-260128-image-fefdcf24ebb1"
+      }
+    },
+    {
+      "id": "model-quote-aigc-image-kling-3-0-image-396ecdadf8b0",
+      "name": "aigc-image-kling-3.0",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.308100",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "CrazyRouter",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-aigc-image-kling-3-0-image-396ecdadf8b0",
+        "en": "https://www.llmprice.site/en/models/model-quote-aigc-image-kling-3-0-image-396ecdadf8b0"
+      }
+    },
+    {
+      "id": "model-quote-anyshoot-replaceimage-image-8a9a40fd6761",
+      "name": "AnyShoot ReplaceImage",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.906300",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "302.AI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-anyshoot-replaceimage-image-8a9a40fd6761",
+        "en": "https://www.llmprice.site/en/models/model-quote-anyshoot-replaceimage-image-8a9a40fd6761"
+      }
+    },
+    {
+      "id": "model-quote-anyshoot-replaceimage-v3-image-07b0405776e2",
+      "name": "AnyShoot ReplaceImage V3",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.906300",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "302.AI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-anyshoot-replaceimage-v3-image-07b0405776e2",
+        "en": "https://www.llmprice.site/en/models/model-quote-anyshoot-replaceimage-v3-image-07b0405776e2"
+      }
+    },
+    {
+      "id": "model-quote-baidubce-irag-1-0-image-7df9a286e7fa",
+      "name": "baidubce-irag-1.0",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.362500",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "302.AI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-baidubce-irag-1-0-image-7df9a286e7fa",
+        "en": "https://www.llmprice.site/en/models/model-quote-baidubce-irag-1-0-image-7df9a286e7fa"
+      }
+    },
+    {
+      "id": "model-quote-cogview-4-250304-image-1c25f7c6bb40",
+      "name": "cogview-4-250304",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.072500",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "302.AI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-cogview-4-250304-image-1c25f7c6bb40",
+        "en": "https://www.llmprice.site/en/models/model-quote-cogview-4-250304-image-1c25f7c6bb40"
+      }
+    },
+    {
+      "id": "model-quote-cogview-4-image-8c13758ede85",
+      "name": "cogview-4",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.072500",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "302.AI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-cogview-4-image-8c13758ede85",
+        "en": "https://www.llmprice.site/en/models/model-quote-cogview-4-image-8c13758ede85"
+      }
+    },
+    {
+      "id": "model-quote-dall-e-2-1024x1024-image-2276cb3445f8",
+      "name": "DALL-E 2 1024x1024",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 1,
+      "relay_channel_count": 0,
+      "latest_quote_date": "2026-11-13",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.020000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "OpenAI",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "USD",
+        "reference_cost": "0.020000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "OpenAI",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-dall-e-2-1024x1024-image-2276cb3445f8",
+        "en": "https://www.llmprice.site/en/models/model-quote-dall-e-2-1024x1024-image-2276cb3445f8"
+      }
+    },
+    {
+      "id": "model-quote-dall-e-2-image-d6ce1fd3627c",
+      "name": "dall-e-2",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.116000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "302.AI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-dall-e-2-image-d6ce1fd3627c",
+        "en": "https://www.llmprice.site/en/models/model-quote-dall-e-2-image-d6ce1fd3627c"
+      }
+    },
+    {
+      "id": "model-quote-dall-e-3-hd-1024x1024-image-f4c0e4d114cf",
+      "name": "DALL-E 3 HD 1024x1024",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 1,
+      "relay_channel_count": 0,
+      "latest_quote_date": "2026-11-13",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.080000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "OpenAI",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "USD",
+        "reference_cost": "0.080000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "OpenAI",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-dall-e-3-hd-1024x1024-image-f4c0e4d114cf",
+        "en": "https://www.llmprice.site/en/models/model-quote-dall-e-3-hd-1024x1024-image-f4c0e4d114cf"
+      }
+    },
+    {
+      "id": "model-quote-dall-e-3-image-ef1ea9dba44c",
+      "name": "dall-e-3",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 4,
+      "official_channel_count": 0,
+      "relay_channel_count": 4,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.020000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "RunAPI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-dall-e-3-image-ef1ea9dba44c",
+        "en": "https://www.llmprice.site/en/models/model-quote-dall-e-3-image-ef1ea9dba44c"
+      }
+    },
+    {
+      "id": "model-quote-dall-e-3-standard-1024x1024-image-1d3231fc8377",
+      "name": "DALL-E 3 Standard 1024x1024",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 1,
+      "relay_channel_count": 0,
+      "latest_quote_date": "2026-11-13",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.040000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "OpenAI",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "USD",
+        "reference_cost": "0.040000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "OpenAI",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-dall-e-3-standard-1024x1024-image-1d3231fc8377",
+        "en": "https://www.llmprice.site/en/models/model-quote-dall-e-3-standard-1024x1024-image-1d3231fc8377"
+      }
+    },
+    {
+      "id": "model-quote-describe-image-3e6fc49ba83e",
+      "name": "Describe",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.072500",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "302.AI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-describe-image-3e6fc49ba83e",
+        "en": "https://www.llmprice.site/en/models/model-quote-describe-image-3e6fc49ba83e"
+      }
+    },
+    {
+      "id": "model-quote-doubao-seedream-3-0-t2i-250415-image-143a317cfac5",
+      "name": "doubao-seedream-3-0-t2i-250415",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 2,
+      "official_channel_count": 0,
+      "relay_channel_count": 2,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.021000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "RunAPI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-doubao-seedream-3-0-t2i-250415-image-143a317cfac5",
+        "en": "https://www.llmprice.site/en/models/model-quote-doubao-seedream-3-0-t2i-250415-image-143a317cfac5"
+      }
+    },
+    {
+      "id": "model-quote-doubao-seedream-4-0-250828-image-9a2ab7df211f",
+      "name": "doubao-seedream-4-0-250828",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 2,
+      "official_channel_count": 0,
+      "relay_channel_count": 2,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.025000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "RunAPI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-doubao-seedream-4-0-250828-image-9a2ab7df211f",
+        "en": "https://www.llmprice.site/en/models/model-quote-doubao-seedream-4-0-250828-image-9a2ab7df211f"
+      }
+    },
+    {
+      "id": "model-quote-doubao-seedream-4-0-image-85a4f825c7d5",
+      "name": "doubao-seedream-4-0",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.207100",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "CrazyRouter",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-doubao-seedream-4-0-image-85a4f825c7d5",
+        "en": "https://www.llmprice.site/en/models/model-quote-doubao-seedream-4-0-image-85a4f825c7d5"
+      }
+    },
+    {
+      "id": "model-quote-doubao-seedream-4-5-251128-image-5282e6b3a64c",
+      "name": "doubao-seedream-4-5-251128",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 2,
+      "official_channel_count": 0,
+      "relay_channel_count": 2,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.028000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "RunAPI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-doubao-seedream-4-5-251128-image-5282e6b3a64c",
+        "en": "https://www.llmprice.site/en/models/model-quote-doubao-seedream-4-5-251128-image-5282e6b3a64c"
+      }
+    },
+    {
+      "id": "model-quote-doubao-seedream-4-5-image-7a0ac1e2ec8c",
+      "name": "doubao-seedream-4.5",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 2,
+      "official_channel_count": 0,
+      "relay_channel_count": 2,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.250000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "优云智算",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-doubao-seedream-4-5-image-7a0ac1e2ec8c",
+        "en": "https://www.llmprice.site/en/models/model-quote-doubao-seedream-4-5-image-7a0ac1e2ec8c"
+      }
+    },
+    {
+      "id": "model-quote-doubao-seedream-5-0-flash-image-174eeae67801",
+      "name": "doubao-seedream-5-0-flash",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.129800",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "CrazyRouter",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-doubao-seedream-5-0-flash-image-174eeae67801",
+        "en": "https://www.llmprice.site/en/models/model-quote-doubao-seedream-5-0-flash-image-174eeae67801"
+      }
+    },
+    {
+      "id": "model-quote-doubao-seedream-5-0-lite-image-9f03d23f0d7d",
+      "name": "doubao-seedream-5-0-lite",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.238100",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "CrazyRouter",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-doubao-seedream-5-0-lite-image-9f03d23f0d7d",
+        "en": "https://www.llmprice.site/en/models/model-quote-doubao-seedream-5-0-lite-image-9f03d23f0d7d"
+      }
+    },
+    {
+      "id": "model-quote-doubao-seedream-5-0-pro-image-6bdbd608d242",
+      "name": "doubao-seedream-5-0-pro",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.021600",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "CrazyRouter",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-doubao-seedream-5-0-pro-image-6bdbd608d242",
+        "en": "https://www.llmprice.site/en/models/model-quote-doubao-seedream-5-0-pro-image-6bdbd608d242"
+      }
+    },
+    {
+      "id": "model-quote-edit-image-5ff8ca78df6d",
+      "name": "Edit",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 0,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.145000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "302.AI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-edit-image-5ff8ca78df6d",
+        "en": "https://www.llmprice.site/en/models/model-quote-edit-image-5ff8ca78df6d"
+      }
+    },
+    {
+      "id": "model-doubao-seedance",
+      "name": "豆包 doubao-seedance 视频",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 40,
+      "channel_count": 4,
+      "official_channel_count": 1,
+      "relay_channel_count": 3,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "1.160000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "Together AI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-doubao-seedance",
+        "en": "https://www.llmprice.site/en/models/model-doubao-seedance"
+      }
+    },
+    {
+      "id": "model-quote-sora-2-139a360c872e",
+      "name": "Sora 2",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 39,
+      "channel_count": 3,
+      "official_channel_count": 0,
+      "relay_channel_count": 3,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.450000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "PoloAPI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-sora-2-139a360c872e",
+        "en": "https://www.llmprice.site/en/models/model-quote-sora-2-139a360c872e"
+      }
+    },
+    {
+      "id": "model-quote-google-veo-3-1-a0d470d86db4",
+      "name": "Google Veo 3.1",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 38,
+      "channel_count": 11,
+      "official_channel_count": 0,
+      "relay_channel_count": 11,
+      "latest_quote_date": "2026-11-16T14:57:42+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.110292",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "OpenLux · Discounted-Gemini-2",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-16T14:57:38+08:00"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-google-veo-3-1-a0d470d86db4",
+        "en": "https://www.llmprice.site/en/models/model-quote-google-veo-3-1-a0d470d86db4"
+      }
+    },
+    {
+      "id": "model-kling-video",
+      "name": "可灵视频",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 37,
+      "channel_count": 1,
+      "official_channel_count": 1,
+      "relay_channel_count": 0,
+      "latest_quote_date": "2026-11-11",
+      "official_best": {
+        "currency": "CNY",
+        "reference_cost": "5.000000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "快手可灵 · 可灵开放 API",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-11"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "5.000000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "快手可灵 · 可灵开放 API",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-11"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-kling-video",
+        "en": "https://www.llmprice.site/en/models/model-kling-video"
+      }
+    },
+    {
+      "id": "model-quote-veo3-1-fast-aa79b4e0b382",
+      "name": "veo3.1-fast",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 36,
+      "channel_count": 10,
+      "official_channel_count": 0,
+      "relay_channel_count": 10,
+      "latest_quote_date": "2026-11-16T14:57:42+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.080000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "EasyRouter",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-veo3-1-fast-aa79b4e0b382",
+        "en": "https://www.llmprice.site/en/models/model-quote-veo3-1-fast-aa79b4e0b382"
+      }
+    },
+    {
+      "id": "model-wanxiang-video",
+      "name": "通义万相视频",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 36,
+      "channel_count": 10,
+      "official_channel_count": 1,
+      "relay_channel_count": 9,
+      "latest_quote_date": "2026-11-16T14:52:28+08:00",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.500000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "Alibaba Cloud Model Studio",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.450000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "灵芽API",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-wanxiang-video",
+        "en": "https://www.llmprice.site/en/models/model-wanxiang-video"
+      }
+    },
+    {
+      "id": "model-quote-sora-2-pro-15dde89e9b02",
+      "name": "Sora 2 Pro",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 35,
+      "channel_count": 2,
+      "official_channel_count": 0,
+      "relay_channel_count": 2,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "2.000000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "PoloAPI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-sora-2-pro-15dde89e9b02",
+        "en": "https://www.llmprice.site/en/models/model-quote-sora-2-pro-15dde89e9b02"
+      }
+    },
+    {
+      "id": "model-quote-kling-v3-4d00675018c3",
+      "name": "kling-v3",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 34,
+      "channel_count": 3,
+      "official_channel_count": 0,
+      "relay_channel_count": 3,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.670000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "灵芽API",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-kling-v3-4d00675018c3",
+        "en": "https://www.llmprice.site/en/models/model-quote-kling-v3-4d00675018c3"
+      }
+    },
+    {
+      "id": "model-quote-doubao-seedance-2-5-ff877d9cbead",
+      "name": "Doubao-Seedance-2.5",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 33,
+      "channel_count": 3,
+      "official_channel_count": 0,
+      "relay_channel_count": 3,
+      "latest_quote_date": "2026-11-16T14:52:26+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.800000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "LantAPI · Seedance视频模型",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-16T14:52:26+08:00"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-doubao-seedance-2-5-ff877d9cbead",
+        "en": "https://www.llmprice.site/en/models/model-quote-doubao-seedance-2-5-ff877d9cbead"
+      }
+    },
+    {
+      "id": "model-quote-wan3-0-video-08d359d38b5e",
+      "name": "wan3.0-video",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 33,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "1.623000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "CrazyRouter",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-wan3-0-video-08d359d38b5e",
+        "en": "https://www.llmprice.site/en/models/model-quote-wan3-0-video-08d359d38b5e"
+      }
+    },
+    {
+      "id": "model-quote-vidu-q3-bc42d4f68352",
+      "name": "Vidu Q3",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 32,
+      "channel_count": 3,
+      "official_channel_count": 0,
+      "relay_channel_count": 3,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.409500",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "灵芽API",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-vidu-q3-bc42d4f68352",
+        "en": "https://www.llmprice.site/en/models/model-quote-vidu-q3-bc42d4f68352"
+      }
+    },
+    {
+      "id": "model-quote-kling-3-0-turbo-0907ce289933",
+      "name": "kling-3.0-turbo",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 31,
+      "channel_count": 2,
+      "official_channel_count": 0,
+      "relay_channel_count": 2,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "3.045000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "CrazyRouter",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-kling-3-0-turbo-0907ce289933",
+        "en": "https://www.llmprice.site/en/models/model-quote-kling-3-0-turbo-0907ce289933"
+      }
+    },
+    {
+      "id": "model-quote-minimax-hailuo-2-3-5f66612c3f36",
+      "name": "MiniMax-Hailuo-2.3",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 31,
+      "channel_count": 4,
+      "official_channel_count": 0,
+      "relay_channel_count": 4,
+      "latest_quote_date": "2026-11-16T14:53:16+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.333300",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "优云智算",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-minimax-hailuo-2-3-5f66612c3f36",
+        "en": "https://www.llmprice.site/en/models/model-quote-minimax-hailuo-2-3-5f66612c3f36"
+      }
+    },
+    {
+      "id": "model-quote-grok-imagine-video-1-5-f89a56069586",
+      "name": "Grok Imagine Video 1.5",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 30,
+      "channel_count": 4,
+      "official_channel_count": 1,
+      "relay_channel_count": 3,
+      "latest_quote_date": "2026-11-16T14:57:05+08:00",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.700000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "xAI",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.158976",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "LinksAPI · Grok",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-16T14:52:28+08:00"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-grok-imagine-video-1-5-f89a56069586",
+        "en": "https://www.llmprice.site/en/models/model-quote-grok-imagine-video-1-5-f89a56069586"
+      }
+    },
+    {
+      "id": "model-quote-vidu-q3-turbo-7040e87d7d1c",
+      "name": "Vidu Q3 Turbo",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 30,
+      "channel_count": 3,
+      "official_channel_count": 0,
+      "relay_channel_count": 3,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.247000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "灵芽API",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-vidu-q3-turbo-7040e87d7d1c",
+        "en": "https://www.llmprice.site/en/models/model-quote-vidu-q3-turbo-7040e87d7d1c"
+      }
+    },
+    {
+      "id": "model-quote-wan-2-6-i2v-08509c25b1d6",
+      "name": "Wan 2.6 I2V",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 29,
+      "channel_count": 5,
+      "official_channel_count": 0,
+      "relay_channel_count": 5,
+      "latest_quote_date": "2026-11-16T14:57:42+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.071677",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "OpenLux · Alibaba-1",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-16T14:57:38+08:00"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-wan-2-6-i2v-08509c25b1d6",
+        "en": "https://www.llmprice.site/en/models/model-quote-wan-2-6-i2v-08509c25b1d6"
+      }
+    },
+    {
+      "id": "model-quote-grok-video-74c2edf9611c",
+      "name": "Grok Video",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 28,
+      "channel_count": 4,
+      "official_channel_count": 1,
+      "relay_channel_count": 3,
+      "latest_quote_date": "2026-11-16T14:57:48+08:00",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.050000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "xAI",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.099360",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "LinksAPI · Grok",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-16T14:52:28+08:00"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-grok-video-74c2edf9611c",
+        "en": "https://www.llmprice.site/en/models/model-quote-grok-video-74c2edf9611c"
+      }
+    },
+    {
+      "id": "model-quote-kling-v2-6-ee26b15f2477",
+      "name": "kling-v2-6",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 28,
+      "channel_count": 2,
+      "official_channel_count": 0,
+      "relay_channel_count": 2,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "1.522500",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "CrazyRouter",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-kling-v2-6-ee26b15f2477",
+        "en": "https://www.llmprice.site/en/models/model-quote-kling-v2-6-ee26b15f2477"
+      }
+    },
+    {
+      "id": "model-quote-doubao-seedance-2-0-fast-70b7849f9d62",
+      "name": "Doubao-Seedance-2.0-fast",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 27,
+      "channel_count": 2,
+      "official_channel_count": 0,
+      "relay_channel_count": 2,
+      "latest_quote_date": "2026-11-16T14:56:27+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.950000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "灵芽API · default",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-16T14:56:27+08:00"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-doubao-seedance-2-0-fast-70b7849f9d62",
+        "en": "https://www.llmprice.site/en/models/model-quote-doubao-seedance-2-0-fast-70b7849f9d62"
+      }
+    },
+    {
+      "id": "model-quote-wan-2-6-t2v-81f57e2ab3d7",
+      "name": "Wan 2.6 T2V",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 27,
+      "channel_count": 3,
+      "official_channel_count": 0,
+      "relay_channel_count": 3,
+      "latest_quote_date": "2026-11-16T14:57:05+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.600000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "灵芽API",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-wan-2-6-t2v-81f57e2ab3d7",
+        "en": "https://www.llmprice.site/en/models/model-quote-wan-2-6-t2v-81f57e2ab3d7"
+      }
+    },
+    {
+      "id": "model-quote-google-veo-3-1-lite-b4e4ed8c56c1",
+      "name": "Google Veo 3.1 Lite",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 26,
+      "channel_count": 4,
+      "official_channel_count": 0,
+      "relay_channel_count": 4,
+      "latest_quote_date": "2026-11-16T14:57:05+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.030000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "EasyRouter",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-google-veo-3-1-lite-b4e4ed8c56c1",
+        "en": "https://www.llmprice.site/en/models/model-quote-google-veo-3-1-lite-b4e4ed8c56c1"
+      }
+    },
+    {
+      "id": "model-quote-minimax-hailuo-2-3-fast-1a1bd4647534",
+      "name": "MiniMax-Hailuo-2.3-Fast",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 26,
+      "channel_count": 3,
+      "official_channel_count": 0,
+      "relay_channel_count": 3,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.260000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "RunAPI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-minimax-hailuo-2-3-fast-1a1bd4647534",
+        "en": "https://www.llmprice.site/en/models/model-quote-minimax-hailuo-2-3-fast-1a1bd4647534"
+      }
+    },
+    {
+      "id": "model-quote-kling-v2-5-turbo-3a1fe1abe15b",
+      "name": "kling-v2-5-turbo",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 25,
+      "channel_count": 3,
+      "official_channel_count": 0,
+      "relay_channel_count": 3,
+      "latest_quote_date": "2026-11-16T14:57:06+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.900000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "RunAPI",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-kling-v2-5-turbo-3a1fe1abe15b",
+        "en": "https://www.llmprice.site/en/models/model-quote-kling-v2-5-turbo-3a1fe1abe15b"
+      }
+    },
+    {
+      "id": "model-cogvideox",
+      "name": "智谱 CogVideoX 视频",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 24,
+      "channel_count": 4,
+      "official_channel_count": 2,
+      "relay_channel_count": 2,
+      "latest_quote_date": "2026-11-16T14:57:06+08:00",
+      "official_best": {
+        "currency": "CNY",
+        "reference_cost": "0.010000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "智谱 CogVideoX",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.010000",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "智谱 CogVideoX",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-cogvideox",
+        "en": "https://www.llmprice.site/en/models/model-cogvideox"
+      }
+    },
+    {
+      "id": "model-quote-viduq3-pro-907095011058",
+      "name": "viduq3-pro",
+      "developer": "未披露",
+      "modality": "video",
+      "hotness_score": 24,
+      "channel_count": 1,
+      "official_channel_count": 0,
+      "relay_channel_count": 1,
+      "latest_quote_date": "2026-11-13",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.513500",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "灵芽API",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-quote-viduq3-pro-907095011058",
+        "en": "https://www.llmprice.site/en/models/model-quote-viduq3-pro-907095011058"
+      }
+    }
+  ]
+}
