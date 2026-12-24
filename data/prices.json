@@ -8,12 +8,12 @@
     "methodology_zh": "https://www.llmprice.site/methodology",
     "license": "CC-BY-4.0"
   },
-  "latest_quote_date": "2026-12-24T04:23:25+08:00",
+  "latest_quote_date": "2026-12-25T04:24:37+08:00",
   "fx_reference": {
     "base_currency": "USD",
     "quote_currency": "CNY",
-    "rate": "6.7081",
-    "published_at": "2026-12-23T01:15:00Z"
+    "rate": "6.7040",
+    "published_at": "2026-12-24T01:15:00Z"
   },
   "reference_workloads": {
     "text": "1 request: 10,000 input tokens + 1,000 output tokens (peak/list price)",
@@ -241,7 +241,7 @@
       "channel_count": 64,
       "official_channel_count": 1,
       "relay_channel_count": 63,
-      "latest_quote_date": "2026-12-23",
+      "latest_quote_date": "2026-12-25",
       "official_best": {
         "currency": "USD",
         "reference_cost": "0.060000",
@@ -678,7 +678,7 @@
       "channel_count": 81,
       "official_channel_count": 0,
       "relay_channel_count": 81,
-      "latest_quote_date": "2026-12-24T04:23:25+08:00",
+      "latest_quote_date": "2026-12-25T04:24:37+08:00",
       "official_best": null,
       "overall_best": {
         "currency": "CNY",
@@ -765,7 +765,7 @@
       "channel_count": 80,
       "official_channel_count": 0,
       "relay_channel_count": 80,
-      "latest_quote_date": "2026-12-24T04:23:25+08:00",
+      "latest_quote_date": "2026-12-25T04:24:37+08:00",
       "official_best": null,
       "overall_best": {
         "currency": "CNY",
