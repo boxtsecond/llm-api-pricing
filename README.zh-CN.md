@@ -7,7 +7,7 @@
 
 本仓库每日自动导出 **[LLMPrice 大模型价格排行榜](https://www.llmprice.site/)** 的公开可溯源报价数据，涵盖主流文本大模型（LLM）、图像生成模型与视频生成模型的**官方直连渠道与第三方中转渠道**价格。
 
-- **最新报价日期**：`2026-12-26`
+- **最新报价日期**：`2026-12-27`
 - **快照收录热门模型数**：`75`（完整目录见 [在线模型比价页](https://www.llmprice.site/models)）
 - **USD/CNY 参考汇率：`6.7004`（发布于 `2026-12-25T01:15:00Z`）**
 - **数据文件**：[`data/prices.json`](./data/prices.json) · [`data/prices.csv`](./data/prices.csv)
@@ -28,7 +28,7 @@
 | Claude Fable 5.2 | $8 / $40 | ¥0.19 (估算) / ¥0.96 (估算) | 61 | [查看明细](https://www.llmprice.site/models/model-quote-claude-fable-5-2-ffe9eded024c) |
 | Claude Opus 5 | $5 / $25 | ¥0.13 (估算) / ¥0.65 (估算) | 61 | [查看明细](https://www.llmprice.site/models/model-quote-claude-opus-5-4879074d1ddf) |
 | GPT-6 Astra | — | — | 0 | [查看明细](https://www.llmprice.site/models/model-quote-gpt-6-astra-4620d53d3694) |
-| GPT-6.1 Sol | $2 / $10 | ¥0.01 (估算) / ¥0.07 (估算) | 64 | [查看明细](https://www.llmprice.site/models/model-quote-gpt-6-1-sol-9859f225e75f) |
+| GPT-6.1 Sol | — | — | 0 | [查看明细](https://www.llmprice.site/models/model-quote-gpt-6-1-sol-9859f225e75f) |
 | GPT-6 Luna | $0.1 / $0.5 | ¥0.005 / ¥0.005 | 62 | [查看明细](https://www.llmprice.site/models/model-quote-gpt-6-luna-274adc88c342) |
 | Claude Sonnet 5.5 | $2 / $10 | ¥0.06 (估算) / ¥0.3 (估算) | 63 | [查看明细](https://www.llmprice.site/models/model-quote-claude-sonnet-5-5-87d5a61c63c7) |
 | Claude Opus 5.5 | $4 / $20 | ¥0.1 (估算) / ¥0.52 (估算) | 64 | [查看明细](https://www.llmprice.site/models/model-quote-claude-opus-5-5-52e1850acdda) |

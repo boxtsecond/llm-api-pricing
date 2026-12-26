@@ -7,7 +7,7 @@
 
 Daily open dataset of **LLM (text), image, and video API pricing** across official vendors, cloud hosts, and third-party relay providers, exported from **[LLMPrice — AI Inference Market](https://www.llmprice.site/en)**.
 
-- **Latest quote date**: `2026-12-26`
+- **Latest quote date**: `2026-12-27`
 - **Models in snapshot**: `75`
 - **USD/CNY reference rate: `6.7004` (published `2026-12-25T01:15:00Z`).**
 - **Machine-readable files**: [`data/prices.json`](./data/prices.json) · [`data/prices.csv`](./data/prices.csv)
@@ -28,7 +28,7 @@ Reference workload: `10,000 input + 1,000 output tokens` (peak/list price). For 
 | Claude Fable 5.2 | $8 / $40 | ¥0.19 (est.) / ¥0.96 (est.) | 61 | [Compare](https://www.llmprice.site/en/models/model-quote-claude-fable-5-2-ffe9eded024c) |
 | Claude Opus 5 | $5 / $25 | ¥0.13 (est.) / ¥0.65 (est.) | 61 | [Compare](https://www.llmprice.site/en/models/model-quote-claude-opus-5-4879074d1ddf) |
 | GPT-6 Astra | — | — | 0 | [Compare](https://www.llmprice.site/en/models/model-quote-gpt-6-astra-4620d53d3694) |
-| GPT-6.1 Sol | $2 / $10 | ¥0.01 (est.) / ¥0.07 (est.) | 64 | [Compare](https://www.llmprice.site/en/models/model-quote-gpt-6-1-sol-9859f225e75f) |
+| GPT-6.1 Sol | — | — | 0 | [Compare](https://www.llmprice.site/en/models/model-quote-gpt-6-1-sol-9859f225e75f) |
 | GPT-6 Luna | $0.1 / $0.5 | ¥0.005 / ¥0.005 | 62 | [Compare](https://www.llmprice.site/en/models/model-quote-gpt-6-luna-274adc88c342) |
 | Claude Sonnet 5.5 | $2 / $10 | ¥0.06 (est.) / ¥0.3 (est.) | 63 | [Compare](https://www.llmprice.site/en/models/model-quote-claude-sonnet-5-5-87d5a61c63c7) |
 | Claude Opus 5.5 | $4 / $20 | ¥0.1 (est.) / ¥0.52 (est.) | 64 | [Compare](https://www.llmprice.site/en/models/model-quote-claude-opus-5-5-52e1850acdda) |

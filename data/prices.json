@@ -8,7 +8,7 @@
     "methodology_zh": "https://www.llmprice.site/methodology",
     "license": "CC-BY-4.0"
   },
-  "latest_quote_date": "2026-12-26T04:23:51+08:00",
+  "latest_quote_date": "2026-12-27",
   "fx_reference": {
     "base_currency": "USD",
     "quote_currency": "CNY",
@@ -115,30 +115,12 @@
       "developer": "未披露",
       "modality": "text",
       "hotness_score": 97,
-      "channel_count": 64,
-      "official_channel_count": 1,
-      "relay_channel_count": 63,
-      "latest_quote_date": "2026-12-23",
-      "official_best": {
-        "currency": "USD",
-        "reference_cost": "0.030000",
-        "input_per_1m_tokens": "2",
-        "output_per_1m_tokens": "10",
-        "provider": "OpenAI · 官方国际站",
-        "source_kind": "official",
-        "is_estimated": false,
-        "updated_at": "2026-11-13"
-      },
-      "overall_best": {
-        "currency": "CNY",
-        "reference_cost": "0.000170",
-        "input_per_1m_tokens": "0.01",
-        "output_per_1m_tokens": "0.07",
-        "provider": "XTXTokenMirror · 官方订阅渠道",
-        "source_kind": "relay",
-        "is_estimated": true,
-        "updated_at": "2026-11-13"
-      },
+      "channel_count": 0,
+      "official_channel_count": 0,
+      "relay_channel_count": 0,
+      "latest_quote_date": null,
+      "official_best": null,
+      "overall_best": null,
       "urls": {
         "zh": "https://www.llmprice.site/models/model-quote-gpt-6-1-sol-9859f225e75f",
         "en": "https://www.llmprice.site/en/models/model-quote-gpt-6-1-sol-9859f225e75f"
@@ -223,7 +205,7 @@
       "channel_count": 64,
       "official_channel_count": 1,
       "relay_channel_count": 63,
-      "latest_quote_date": "2026-12-25",
+      "latest_quote_date": "2026-12-27",
       "official_best": {
         "currency": "USD",
         "reference_cost": "0.060000",
@@ -441,7 +423,7 @@
       "channel_count": 61,
       "official_channel_count": 1,
       "relay_channel_count": 60,
-      "latest_quote_date": "2026-12-24",
+      "latest_quote_date": "2026-12-27",
       "official_best": {
         "currency": "USD",
         "reference_cost": "0.008580",
@@ -616,6 +598,32 @@
       }
     },
     {
+      "id": "model-auto-5c9df9548987c3340a61",
+      "name": "gemini-4-hydrogen",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 65,
+      "channel_count": 55,
+      "official_channel_count": 0,
+      "relay_channel_count": 55,
+      "latest_quote_date": "2026-12-26T04:24:10+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.003231",
+        "input_per_1m_tokens": "0.215415",
+        "output_per_1m_tokens": "1.077075",
+        "provider": "OpenLux · Discounted-Gemini-2",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-12-26T04:22:09+08:00"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-auto-5c9df9548987c3340a61",
+        "en": "https://www.llmprice.site/en/models/model-auto-5c9df9548987c3340a61"
+      }
+    },
+    {
       "id": "model-auto-aebb371dff01c8d85d5e",
       "name": "claude-opus-5-5",
       "developer": "未披露",
@@ -639,6 +647,32 @@
       "urls": {
         "zh": "https://www.llmprice.site/models/model-auto-aebb371dff01c8d85d5e",
         "en": "https://www.llmprice.site/en/models/model-auto-aebb371dff01c8d85d5e"
+      }
+    },
+    {
+      "id": "model-auto-eeb8eda696374f7f350f",
+      "name": "claude-fable-5-2",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 65,
+      "channel_count": 60,
+      "official_channel_count": 0,
+      "relay_channel_count": 60,
+      "latest_quote_date": "2026-12-26T04:24:15+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.006000",
+        "input_per_1m_tokens": "0.4",
+        "output_per_1m_tokens": "2",
+        "provider": "CodeRelay · ClaudeCode-Kiro",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-12-26T04:22:37+08:00"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-auto-eeb8eda696374f7f350f",
+        "en": "https://www.llmprice.site/en/models/model-auto-eeb8eda696374f7f350f"
       }
     },
     {
@@ -726,67 +760,6 @@
       "urls": {
         "zh": "https://www.llmprice.site/models/model-claude-relay",
         "en": "https://www.llmprice.site/en/models/model-claude-relay"
-      }
-    },
-    {
-      "id": "model-doubao-seed",
-      "name": "豆包 doubao-seed 文本",
-      "developer": "未披露",
-      "modality": "text",
-      "hotness_score": 0,
-      "channel_count": 1,
-      "official_channel_count": 1,
-      "relay_channel_count": 0,
-      "latest_quote_date": "2026-12-15",
-      "official_best": {
-        "currency": "CNY",
-        "reference_cost": "0.010700",
-        "input_per_1m_tokens": "0.8",
-        "output_per_1m_tokens": "2.7",
-        "provider": "火山方舟 · 方舟官方 API",
-        "source_kind": "official",
-        "is_estimated": false,
-        "updated_at": "2026-11-11"
-      },
-      "overall_best": {
-        "currency": "CNY",
-        "reference_cost": "0.010700",
-        "input_per_1m_tokens": "0.8",
-        "output_per_1m_tokens": "2.7",
-        "provider": "火山方舟 · 方舟官方 API",
-        "source_kind": "official",
-        "is_estimated": false,
-        "updated_at": "2026-11-11"
-      },
-      "urls": {
-        "zh": "https://www.llmprice.site/models/model-doubao-seed",
-        "en": "https://www.llmprice.site/en/models/model-doubao-seed"
-      }
-    },
-    {
-      "id": "model-ernie",
-      "name": "百度 ERNIE 文本",
-      "developer": "未披露",
-      "modality": "text",
-      "hotness_score": 0,
-      "channel_count": 1,
-      "official_channel_count": 0,
-      "relay_channel_count": 0,
-      "latest_quote_date": "2026-12-15",
-      "official_best": null,
-      "overall_best": {
-        "currency": "CNY",
-        "reference_cost": "0.028000",
-        "input_per_1m_tokens": "2",
-        "output_per_1m_tokens": "8",
-        "provider": "百度千帆 · 千帆 ERNIE 自营",
-        "source_kind": "other",
-        "is_estimated": false,
-        "updated_at": "2026-12-15"
-      },
-      "urls": {
-        "zh": "https://www.llmprice.site/models/model-ernie",
-        "en": "https://www.llmprice.site/en/models/model-ernie"
       }
     },
     {
