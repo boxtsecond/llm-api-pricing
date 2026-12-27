@@ -7,7 +7,7 @@
 
 Daily open dataset of **LLM (text), image, and video API pricing** across official vendors, cloud hosts, and third-party relay providers, exported from **[LLMPrice — AI Inference Market](https://www.llmprice.site/en)**.
 
-- **Latest quote date**: `2026-12-27`
+- **Latest quote date**: `2026-12-28`
 - **Models in snapshot**: `75`
 - **USD/CNY reference rate: `6.7004` (published `2026-12-25T01:15:00Z`).**
 - **Machine-readable files**: [`data/prices.json`](./data/prices.json) · [`data/prices.csv`](./data/prices.csv)
@@ -37,7 +37,7 @@ Reference workload: `10,000 input + 1,000 output tokens` (peak/list price). For 
 | Gemini 4 Argon | $2 / $10 | ¥0.08 (est.) / ¥0.4 (est.) | 63 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-4-argon-cccda73bc7f5) |
 | Gemini 3.8 Flash | — | — | 0 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-3-8-flash-27eb418f2f06) |
 | Gemini 3.1 Pro | $2 / $12 | ¥0.08 (est.) / ¥0.48 (est.) | 60 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-3-1-pro-10ccaac64160) |
-| Grok 4.7 | $2 / $6 | ¥0.01 (est.) / ¥0.02 (est.) | 62 | [Compare](https://www.llmprice.site/en/models/model-quote-grok-4-7-c6643f05d2ef) |
+| Grok 4.7 | $2 / $6 | ¥0.01 (est.) / ¥0.02 (est.) | 98 | [Compare](https://www.llmprice.site/en/models/model-quote-grok-4-7-c6643f05d2ef) |
 | DeepSeek V4 Pro | $0.66 / $1.98 | ¥0.01 (est.) / ¥0.02 (est.) | 61 | [Compare](https://www.llmprice.site/en/models/model-quote-deepseek-v4-pro-9d7c36fd7553) |
 | DeepSeek V4.1 Flash | — | ¥0.01 (est.) / ¥0.03 (est.) | 61 | [Compare](https://www.llmprice.site/en/models/model-quote-deepseek-v4-1-flash-3ce75099922c) |
 
