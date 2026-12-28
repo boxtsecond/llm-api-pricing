@@ -7,9 +7,9 @@
 
 Daily open dataset of **LLM (text), image, and video API pricing** across official vendors, cloud hosts, and third-party relay providers, exported from **[LLMPrice — AI Inference Market](https://www.llmprice.site/en)**.
 
-- **Latest quote date**: `2026-12-28`
+- **Latest quote date**: `2026-12-29`
 - **Models in snapshot**: `75`
-- **USD/CNY reference rate: `6.7004` (published `2026-12-25T01:15:00Z`).**
+- **USD/CNY reference rate: `6.7017` (published `2026-12-28T01:15:00Z`).**
 - **Machine-readable files**: [`data/prices.json`](./data/prices.json) · [`data/prices.csv`](./data/prices.csv)
 
 ## Why this dataset is different

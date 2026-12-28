@@ -8,12 +8,12 @@
     "methodology_zh": "https://www.llmprice.site/methodology",
     "license": "CC-BY-4.0"
   },
-  "latest_quote_date": "2026-12-28T04:24:21+08:00",
+  "latest_quote_date": "2026-12-29T04:22:53+08:00",
   "fx_reference": {
     "base_currency": "USD",
     "quote_currency": "CNY",
-    "rate": "6.7004",
-    "published_at": "2026-12-25T01:15:00Z"
+    "rate": "6.7017",
+    "published_at": "2026-12-28T01:15:00Z"
   },
   "reference_workloads": {
     "text": "1 request: 10,000 input tokens + 1,000 output tokens (peak/list price)",
@@ -337,7 +337,7 @@
       "channel_count": 63,
       "official_channel_count": 2,
       "relay_channel_count": 61,
-      "latest_quote_date": "2026-12-23",
+      "latest_quote_date": "2026-12-29",
       "official_best": {
         "currency": "USD",
         "reference_cost": "0.030000",
@@ -407,7 +407,7 @@
       "channel_count": 60,
       "official_channel_count": 2,
       "relay_channel_count": 58,
-      "latest_quote_date": "2026-12-23",
+      "latest_quote_date": "2026-12-29",
       "official_best": {
         "currency": "USD",
         "reference_cost": "0.032000",
@@ -477,7 +477,7 @@
       "channel_count": 61,
       "official_channel_count": 1,
       "relay_channel_count": 60,
-      "latest_quote_date": "2026-12-28",
+      "latest_quote_date": "2026-12-29",
       "official_best": {
         "currency": "USD",
         "reference_cost": "0.008580",
@@ -538,7 +538,7 @@
       "channel_count": 107,
       "official_channel_count": 2,
       "relay_channel_count": 105,
-      "latest_quote_date": "2026-12-28",
+      "latest_quote_date": "2026-12-29",
       "official_best": {
         "currency": "USD",
         "reference_cost": "0.045000",
@@ -573,7 +573,7 @@
       "channel_count": 62,
       "official_channel_count": 1,
       "relay_channel_count": 61,
-      "latest_quote_date": "2026-12-28",
+      "latest_quote_date": "2026-12-29",
       "official_best": {
         "currency": "CNY",
         "reference_cost": "0.108000",
@@ -678,17 +678,17 @@
       "channel_count": 51,
       "official_channel_count": 0,
       "relay_channel_count": 51,
-      "latest_quote_date": "2026-12-28T04:23:09+08:00",
+      "latest_quote_date": "2026-12-29T04:22:53+08:00",
       "official_best": null,
       "overall_best": {
         "currency": "CNY",
-        "reference_cost": "0.000900",
-        "input_per_1m_tokens": "0.06",
-        "output_per_1m_tokens": "0.3",
-        "provider": "Modelflare · openai-award",
+        "reference_cost": "0.000400",
+        "input_per_1m_tokens": "0.02666",
+        "output_per_1m_tokens": "0.1333",
+        "provider": "Moyuu · christmas_test",
         "source_kind": "relay",
         "is_estimated": false,
-        "updated_at": "2026-12-27T04:22:46+08:00"
+        "updated_at": "2026-12-29T04:22:37+08:00"
       },
       "urls": {
         "zh": "https://www.llmprice.site/models/model-auto-1172f010539967c32e3d",
@@ -704,7 +704,7 @@
       "channel_count": 45,
       "official_channel_count": 0,
       "relay_channel_count": 45,
-      "latest_quote_date": "2026-12-28T04:24:21+08:00",
+      "latest_quote_date": "2026-12-29T04:21:08+08:00",
       "official_best": null,
       "overall_best": {
         "currency": "CNY",
