@@ -8,7 +8,7 @@
     "methodology_zh": "https://www.llmprice.site/methodology",
     "license": "CC-BY-4.0"
   },
-  "latest_quote_date": "2026-12-28T04:23:09+08:00",
+  "latest_quote_date": "2026-12-28T04:24:21+08:00",
   "fx_reference": {
     "base_currency": "USD",
     "quote_currency": "CNY",
@@ -98,12 +98,30 @@
       "developer": "未披露",
       "modality": "text",
       "hotness_score": 98,
-      "channel_count": 0,
-      "official_channel_count": 0,
-      "relay_channel_count": 0,
-      "latest_quote_date": null,
-      "official_best": null,
-      "overall_best": null,
+      "channel_count": 121,
+      "official_channel_count": 1,
+      "relay_channel_count": 120,
+      "latest_quote_date": "2026-12-28T04:22:37+08:00",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.150000",
+        "input_per_1m_tokens": "10",
+        "output_per_1m_tokens": "50",
+        "provider": "OpenAI",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.001050",
+        "input_per_1m_tokens": "0.07",
+        "output_per_1m_tokens": "0.35",
+        "provider": "XTXTokenMirror · 官方订阅渠道",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
       "urls": {
         "zh": "https://www.llmprice.site/models/model-quote-gpt-6-astra-4620d53d3694",
         "en": "https://www.llmprice.site/en/models/model-quote-gpt-6-astra-4620d53d3694"
@@ -115,12 +133,30 @@
       "developer": "未披露",
       "modality": "text",
       "hotness_score": 97,
-      "channel_count": 0,
-      "official_channel_count": 0,
-      "relay_channel_count": 0,
-      "latest_quote_date": null,
-      "official_best": null,
-      "overall_best": null,
+      "channel_count": 111,
+      "official_channel_count": 1,
+      "relay_channel_count": 110,
+      "latest_quote_date": "2026-12-26T04:24:06+08:00",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.030000",
+        "input_per_1m_tokens": "2",
+        "output_per_1m_tokens": "10",
+        "provider": "OpenAI · 官方国际站",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000170",
+        "input_per_1m_tokens": "0.01",
+        "output_per_1m_tokens": "0.07",
+        "provider": "XTXTokenMirror · 官方订阅渠道",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
       "urls": {
         "zh": "https://www.llmprice.site/models/model-quote-gpt-6-1-sol-9859f225e75f",
         "en": "https://www.llmprice.site/en/models/model-quote-gpt-6-1-sol-9859f225e75f"
@@ -272,10 +308,10 @@
       "developer": "未披露",
       "modality": "text",
       "hotness_score": 92,
-      "channel_count": 62,
+      "channel_count": 97,
       "official_channel_count": 0,
-      "relay_channel_count": 62,
-      "latest_quote_date": "2026-12-24",
+      "relay_channel_count": 97,
+      "latest_quote_date": "2026-12-28T04:24:20+08:00",
       "official_best": null,
       "overall_best": {
         "currency": "CNY",
@@ -333,12 +369,30 @@
       "developer": "未披露",
       "modality": "text",
       "hotness_score": 90,
-      "channel_count": 0,
-      "official_channel_count": 0,
-      "relay_channel_count": 0,
-      "latest_quote_date": null,
-      "official_best": null,
-      "overall_best": null,
+      "channel_count": 114,
+      "official_channel_count": 2,
+      "relay_channel_count": 112,
+      "latest_quote_date": "2026-12-27T04:22:48+08:00",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.011250",
+        "input_per_1m_tokens": "0.75",
+        "output_per_1m_tokens": "3.75",
+        "provider": "Google Gemini API",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000880",
+        "input_per_1m_tokens": "0.06",
+        "output_per_1m_tokens": "0.28",
+        "provider": "OpenLux · Anti-Gemini-1",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-11-30"
+      },
       "urls": {
         "zh": "https://www.llmprice.site/models/model-quote-gemini-3-8-flash-27eb418f2f06",
         "en": "https://www.llmprice.site/en/models/model-quote-gemini-3-8-flash-27eb418f2f06"
@@ -481,12 +535,30 @@
       "developer": "未披露",
       "modality": "text",
       "hotness_score": 85,
-      "channel_count": 0,
-      "official_channel_count": 0,
-      "relay_channel_count": 0,
-      "latest_quote_date": null,
-      "official_best": null,
-      "overall_best": null,
+      "channel_count": 107,
+      "official_channel_count": 2,
+      "relay_channel_count": 105,
+      "latest_quote_date": "2026-12-28",
+      "official_best": {
+        "currency": "USD",
+        "reference_cost": "0.045000",
+        "input_per_1m_tokens": "3",
+        "output_per_1m_tokens": "15",
+        "provider": "Moonshot AI · 官方国际站",
+        "source_kind": "official",
+        "is_estimated": false,
+        "updated_at": "2026-11-13"
+      },
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000320",
+        "input_per_1m_tokens": "0.02",
+        "output_per_1m_tokens": "0.12",
+        "provider": "A6API · Nv",
+        "source_kind": "relay",
+        "is_estimated": true,
+        "updated_at": "2026-11-13"
+      },
       "urls": {
         "zh": "https://www.llmprice.site/models/model-quote-kimi-k3-0f328d21d624",
         "en": "https://www.llmprice.site/en/models/model-quote-kimi-k3-0f328d21d624"
@@ -624,6 +696,32 @@
       }
     },
     {
+      "id": "model-auto-3d575b988293b35bd905",
+      "name": "claude-haiku-5-5",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 65,
+      "channel_count": 45,
+      "official_channel_count": 0,
+      "relay_channel_count": 45,
+      "latest_quote_date": "2026-12-28T04:24:21+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.000075",
+        "input_per_1m_tokens": "0.005",
+        "output_per_1m_tokens": "0.025",
+        "provider": "CodeRelay · ClaudeCode-Kiro",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-12-28T04:22:34+08:00"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-auto-3d575b988293b35bd905",
+        "en": "https://www.llmprice.site/en/models/model-auto-3d575b988293b35bd905"
+      }
+    },
+    {
       "id": "model-auto-5c9df9548987c3340a61",
       "name": "gemini-4-hydrogen",
       "developer": "未披露",
@@ -647,6 +745,32 @@
       "urls": {
         "zh": "https://www.llmprice.site/models/model-auto-5c9df9548987c3340a61",
         "en": "https://www.llmprice.site/en/models/model-auto-5c9df9548987c3340a61"
+      }
+    },
+    {
+      "id": "model-auto-9bc368051ed52adb7576",
+      "name": "gemini-4-neon",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 65,
+      "channel_count": 49,
+      "official_channel_count": 0,
+      "relay_channel_count": 49,
+      "latest_quote_date": "2026-12-28T04:24:20+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.006462",
+        "input_per_1m_tokens": "0.43083",
+        "output_per_1m_tokens": "2.15415",
+        "provider": "OpenLux · Discounted-Gemini-2",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-12-28T04:22:05+08:00"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-auto-9bc368051ed52adb7576",
+        "en": "https://www.llmprice.site/en/models/model-auto-9bc368051ed52adb7576"
       }
     },
     {
@@ -699,67 +823,6 @@
       "urls": {
         "zh": "https://www.llmprice.site/models/model-auto-eeb8eda696374f7f350f",
         "en": "https://www.llmprice.site/en/models/model-auto-eeb8eda696374f7f350f"
-      }
-    },
-    {
-      "id": "model-auto-fa4e105b433eee2286d2",
-      "name": "gpt-6.2-astra",
-      "developer": "未披露",
-      "modality": "text",
-      "hotness_score": 65,
-      "channel_count": 51,
-      "official_channel_count": 0,
-      "relay_channel_count": 51,
-      "latest_quote_date": "2026-12-27T04:23:48+08:00",
-      "official_best": null,
-      "overall_best": {
-        "currency": "CNY",
-        "reference_cost": "0.003600",
-        "input_per_1m_tokens": "0.24",
-        "output_per_1m_tokens": "1.2",
-        "provider": "Modelflare · openai-award",
-        "source_kind": "relay",
-        "is_estimated": false,
-        "updated_at": "2026-12-27T04:22:46+08:00"
-      },
-      "urls": {
-        "zh": "https://www.llmprice.site/models/model-auto-fa4e105b433eee2286d2",
-        "en": "https://www.llmprice.site/en/models/model-auto-fa4e105b433eee2286d2"
-      }
-    },
-    {
-      "id": "model-glm",
-      "name": "智谱 GLM 文本",
-      "developer": "未披露",
-      "modality": "text",
-      "hotness_score": 60,
-      "channel_count": 1,
-      "official_channel_count": 1,
-      "relay_channel_count": 0,
-      "latest_quote_date": "2026-11-11",
-      "official_best": {
-        "currency": "CNY",
-        "reference_cost": "0.044000",
-        "input_per_1m_tokens": "3",
-        "output_per_1m_tokens": "14",
-        "provider": "智谱 AI · 智谱开放平台",
-        "source_kind": "official",
-        "is_estimated": false,
-        "updated_at": "2026-11-11"
-      },
-      "overall_best": {
-        "currency": "CNY",
-        "reference_cost": "0.044000",
-        "input_per_1m_tokens": "3",
-        "output_per_1m_tokens": "14",
-        "provider": "智谱 AI · 智谱开放平台",
-        "source_kind": "official",
-        "is_estimated": false,
-        "updated_at": "2026-11-11"
-      },
-      "urls": {
-        "zh": "https://www.llmprice.site/models/model-glm",
-        "en": "https://www.llmprice.site/en/models/model-glm"
       }
     },
     {
