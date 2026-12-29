@@ -8,7 +8,7 @@
     "methodology_zh": "https://www.llmprice.site/methodology",
     "license": "CC-BY-4.0"
   },
-  "latest_quote_date": "2026-12-29T04:22:53+08:00",
+  "latest_quote_date": "2026-12-29T04:23:44+08:00",
   "fx_reference": {
     "base_currency": "USD",
     "quote_currency": "CNY",
@@ -701,10 +701,10 @@
       "developer": "未披露",
       "modality": "text",
       "hotness_score": 65,
-      "channel_count": 45,
+      "channel_count": 47,
       "official_channel_count": 0,
-      "relay_channel_count": 45,
-      "latest_quote_date": "2026-12-29T04:21:08+08:00",
+      "relay_channel_count": 47,
+      "latest_quote_date": "2026-12-29T04:23:29+08:00",
       "official_best": null,
       "overall_best": {
         "currency": "CNY",
@@ -800,29 +800,29 @@
       }
     },
     {
-      "id": "model-auto-eeb8eda696374f7f350f",
-      "name": "claude-fable-5-2",
+      "id": "model-auto-bde2693a28152e1f83fc",
+      "name": "gpt-6.3-astra",
       "developer": "未披露",
       "modality": "text",
       "hotness_score": 65,
-      "channel_count": 60,
+      "channel_count": 46,
       "official_channel_count": 0,
-      "relay_channel_count": 60,
-      "latest_quote_date": "2026-12-26T04:24:15+08:00",
+      "relay_channel_count": 46,
+      "latest_quote_date": "2026-12-29T04:23:44+08:00",
       "official_best": null,
       "overall_best": {
         "currency": "CNY",
-        "reference_cost": "0.006000",
-        "input_per_1m_tokens": "0.4",
-        "output_per_1m_tokens": "2",
-        "provider": "CodeRelay · ClaudeCode-Kiro",
+        "reference_cost": "0.001600",
+        "input_per_1m_tokens": "0.10664",
+        "output_per_1m_tokens": "0.5332",
+        "provider": "Moyuu · christmas_test",
         "source_kind": "relay",
         "is_estimated": false,
-        "updated_at": "2026-12-26T04:22:37+08:00"
+        "updated_at": "2026-12-29T04:22:37+08:00"
       },
       "urls": {
-        "zh": "https://www.llmprice.site/models/model-auto-eeb8eda696374f7f350f",
-        "en": "https://www.llmprice.site/en/models/model-auto-eeb8eda696374f7f350f"
+        "zh": "https://www.llmprice.site/models/model-auto-bde2693a28152e1f83fc",
+        "en": "https://www.llmprice.site/en/models/model-auto-bde2693a28152e1f83fc"
       }
     },
     {
