@@ -7,9 +7,9 @@
 
 Daily open dataset of **LLM (text), image, and video API pricing** across official vendors, cloud hosts, and third-party relay providers, exported from **[LLMPrice — AI Inference Market](https://www.llmprice.site/en)**.
 
-- **Latest quote date**: `2026-12-29`
+- **Latest quote date**: `2026-12-31`
 - **Models in snapshot**: `75`
-- **USD/CNY reference rate: `6.7017` (published `2026-12-28T01:15:00Z`).**
+- **USD/CNY reference rate: `6.6998` (published `2026-12-30T01:15:00Z`).**
 - **Machine-readable files**: [`data/prices.json`](./data/prices.json) · [`data/prices.csv`](./data/prices.csv)
 
 ## Why this dataset is different
@@ -29,12 +29,12 @@ Reference workload: `10,000 input + 1,000 output tokens` (peak/list price). For 
 | Claude Opus 5 | $5 / $25 | ¥0.13 (est.) / ¥0.65 (est.) | 61 | [Compare](https://www.llmprice.site/en/models/model-quote-claude-opus-5-4879074d1ddf) |
 | GPT-6 Astra | $10 / $50 | ¥0.07 (est.) / ¥0.35 (est.) | 121 | [Compare](https://www.llmprice.site/en/models/model-quote-gpt-6-astra-4620d53d3694) |
 | GPT-6.1 Sol | $2 / $10 | ¥0.01 (est.) / ¥0.07 (est.) | 111 | [Compare](https://www.llmprice.site/en/models/model-quote-gpt-6-1-sol-9859f225e75f) |
-| GPT-6 Luna | $0.1 / $0.5 | ¥0.005 / ¥0.005 | 62 | [Compare](https://www.llmprice.site/en/models/model-quote-gpt-6-luna-274adc88c342) |
+| GPT-6 Luna | $0.1 / $0.5 | ¥0.005 / ¥0.005 | 92 | [Compare](https://www.llmprice.site/en/models/model-quote-gpt-6-luna-274adc88c342) |
 | Claude Sonnet 5.5 | $2 / $10 | ¥0.06 (est.) / ¥0.3 (est.) | 63 | [Compare](https://www.llmprice.site/en/models/model-quote-claude-sonnet-5-5-87d5a61c63c7) |
 | Claude Opus 5.5 | $4 / $20 | ¥0.1 (est.) / ¥0.52 (est.) | 64 | [Compare](https://www.llmprice.site/en/models/model-quote-claude-opus-5-5-52e1850acdda) |
 | Claude Haiku 5.5 | $0.1 / $0.5 | ¥0.01 / ¥0.03 | 61 | [Compare](https://www.llmprice.site/en/models/model-quote-claude-haiku-5-5-97040f8ec1d0) |
-| Gemini 4 Carbon | — | ¥0.08 (est.) / ¥0.4 (est.) | 97 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-4-carbon-fd340c10a676) |
-| Gemini 4 Argon | $2 / $10 | ¥0.08 (est.) / ¥0.4 (est.) | 63 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-4-argon-cccda73bc7f5) |
+| Gemini 4 Carbon | — | ¥0.08 (est.) / ¥0.4 (est.) | 98 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-4-carbon-fd340c10a676) |
+| Gemini 4 Argon | $2 / $10 | ¥0.08 (est.) / ¥0.4 (est.) | 85 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-4-argon-cccda73bc7f5) |
 | Gemini 3.8 Flash | $0.75 / $3.75 | ¥0.06 / ¥0.28 | 114 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-3-8-flash-27eb418f2f06) |
 | Gemini 3.1 Pro | $2 / $12 | ¥0.08 (est.) / ¥0.48 (est.) | 60 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-3-1-pro-10ccaac64160) |
 | Grok 4.7 | $2 / $6 | ¥0.01 (est.) / ¥0.02 (est.) | 98 | [Compare](https://www.llmprice.site/en/models/model-quote-grok-4-7-c6643f05d2ef) |
