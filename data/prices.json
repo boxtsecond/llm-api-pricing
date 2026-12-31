@@ -8,12 +8,12 @@
     "methodology_zh": "https://www.llmprice.site/methodology",
     "license": "CC-BY-4.0"
   },
-  "latest_quote_date": "2026-12-31T04:23:04+08:00",
+  "latest_quote_date": "2027-01-01T04:25:32+08:00",
   "fx_reference": {
     "base_currency": "USD",
     "quote_currency": "CNY",
-    "rate": "6.6998",
-    "published_at": "2026-12-30T01:15:00Z"
+    "rate": "6.6988",
+    "published_at": "2026-12-31T01:15:00Z"
   },
   "reference_workloads": {
     "text": "1 request: 10,000 input tokens + 1,000 output tokens (peak/list price)",
@@ -101,7 +101,7 @@
       "channel_count": 121,
       "official_channel_count": 1,
       "relay_channel_count": 120,
-      "latest_quote_date": "2026-12-30T04:29:01+08:00",
+      "latest_quote_date": "2027-01-01T04:25:32+08:00",
       "official_best": {
         "currency": "USD",
         "reference_cost": "0.150000",
@@ -136,7 +136,7 @@
       "channel_count": 111,
       "official_channel_count": 1,
       "relay_channel_count": 110,
-      "latest_quote_date": "2026-12-30T04:29:01+08:00",
+      "latest_quote_date": "2027-01-01T04:25:32+08:00",
       "official_best": {
         "currency": "USD",
         "reference_cost": "0.030000",
@@ -206,7 +206,7 @@
       "channel_count": 63,
       "official_channel_count": 1,
       "relay_channel_count": 62,
-      "latest_quote_date": "2026-12-23",
+      "latest_quote_date": "2027-01-01",
       "official_best": {
         "currency": "USD",
         "reference_cost": "0.030000",
@@ -308,9 +308,9 @@
       "developer": "未披露",
       "modality": "text",
       "hotness_score": 92,
-      "channel_count": 98,
+      "channel_count": 99,
       "official_channel_count": 0,
-      "relay_channel_count": 98,
+      "relay_channel_count": 99,
       "latest_quote_date": "2026-12-31T04:22:49+08:00",
       "official_best": null,
       "overall_best": {
@@ -369,10 +369,10 @@
       "developer": "未披露",
       "modality": "text",
       "hotness_score": 90,
-      "channel_count": 114,
+      "channel_count": 115,
       "official_channel_count": 2,
-      "relay_channel_count": 112,
-      "latest_quote_date": "2026-12-31",
+      "relay_channel_count": 113,
+      "latest_quote_date": "2027-01-01T04:25:28+08:00",
       "official_best": {
         "currency": "USD",
         "reference_cost": "0.011250",
@@ -678,17 +678,17 @@
       "channel_count": 51,
       "official_channel_count": 0,
       "relay_channel_count": 51,
-      "latest_quote_date": "2026-12-31T04:23:04+08:00",
+      "latest_quote_date": "2027-01-01T04:25:32+08:00",
       "official_best": null,
       "overall_best": {
         "currency": "CNY",
         "reference_cost": "0.000333",
-        "input_per_1m_tokens": "0.0222",
-        "output_per_1m_tokens": "0.111",
+        "input_per_1m_tokens": "0.02222",
+        "output_per_1m_tokens": "0.1111",
         "provider": "Moyuu · christmas_test",
         "source_kind": "relay",
         "is_estimated": false,
-        "updated_at": "2026-12-31T04:22:49+08:00"
+        "updated_at": "2027-01-01T04:24:35+08:00"
       },
       "urls": {
         "zh": "https://www.llmprice.site/models/model-auto-1172f010539967c32e3d",
@@ -701,10 +701,10 @@
       "developer": "未披露",
       "modality": "text",
       "hotness_score": 65,
-      "channel_count": 27,
+      "channel_count": 35,
       "official_channel_count": 0,
-      "relay_channel_count": 27,
-      "latest_quote_date": "2026-12-30T04:29:58+08:00",
+      "relay_channel_count": 35,
+      "latest_quote_date": "2026-12-31T04:22:49+08:00",
       "official_best": null,
       "overall_best": {
         "currency": "CNY",
@@ -774,6 +774,32 @@
       }
     },
     {
+      "id": "model-auto-811422690b10c7b115ed",
+      "name": "glm-5.4",
+      "developer": "未披露",
+      "modality": "text",
+      "hotness_score": 65,
+      "channel_count": 31,
+      "official_channel_count": 0,
+      "relay_channel_count": 31,
+      "latest_quote_date": "2026-12-31T04:23:58+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.005520",
+        "input_per_1m_tokens": "0.42",
+        "output_per_1m_tokens": "1.3200000000012",
+        "provider": "OpenLux · Self-Deployed-1",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-12-31T04:21:48+08:00"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-auto-811422690b10c7b115ed",
+        "en": "https://www.llmprice.site/en/models/model-auto-811422690b10c7b115ed"
+      }
+    },
+    {
       "id": "model-auto-9bc368051ed52adb7576",
       "name": "gemini-4-neon",
       "developer": "未披露",
@@ -797,32 +823,6 @@
       "urls": {
         "zh": "https://www.llmprice.site/models/model-auto-9bc368051ed52adb7576",
         "en": "https://www.llmprice.site/en/models/model-auto-9bc368051ed52adb7576"
-      }
-    },
-    {
-      "id": "model-auto-aebb371dff01c8d85d5e",
-      "name": "claude-opus-5-5",
-      "developer": "未披露",
-      "modality": "text",
-      "hotness_score": 65,
-      "channel_count": 81,
-      "official_channel_count": 0,
-      "relay_channel_count": 81,
-      "latest_quote_date": "2026-12-26T04:23:51+08:00",
-      "official_best": null,
-      "overall_best": {
-        "currency": "CNY",
-        "reference_cost": "0.001800",
-        "input_per_1m_tokens": "0.12",
-        "output_per_1m_tokens": "0.6",
-        "provider": "可乐AI · claude-kiro-超低价版(80缓)",
-        "source_kind": "relay",
-        "is_estimated": false,
-        "updated_at": "2026-12-24T04:21:45+08:00"
-      },
-      "urls": {
-        "zh": "https://www.llmprice.site/models/model-auto-aebb371dff01c8d85d5e",
-        "en": "https://www.llmprice.site/en/models/model-auto-aebb371dff01c8d85d5e"
       }
     },
     {
@@ -945,6 +945,32 @@
       "urls": {
         "zh": "https://www.llmprice.site/models/model-quote-doubao-seedream-5-0-260128-image-fefdcf24ebb1",
         "en": "https://www.llmprice.site/en/models/model-quote-doubao-seedream-5-0-260128-image-fefdcf24ebb1"
+      }
+    },
+    {
+      "id": "model-auto-7910db247d41d444a9a8",
+      "name": "gemini-nano-banana-2.1",
+      "developer": "未披露",
+      "modality": "image",
+      "hotness_score": 35,
+      "channel_count": 30,
+      "official_channel_count": 0,
+      "relay_channel_count": 30,
+      "latest_quote_date": "2026-12-31T04:23:57+08:00",
+      "official_best": null,
+      "overall_best": {
+        "currency": "CNY",
+        "reference_cost": "0.009502",
+        "input_per_1m_tokens": null,
+        "output_per_1m_tokens": null,
+        "provider": "OpenLux · Discounted-Banana-1",
+        "source_kind": "relay",
+        "is_estimated": false,
+        "updated_at": "2026-12-31T04:21:48+08:00"
+      },
+      "urls": {
+        "zh": "https://www.llmprice.site/models/model-auto-7910db247d41d444a9a8",
+        "en": "https://www.llmprice.site/en/models/model-auto-7910db247d41d444a9a8"
       }
     },
     {
@@ -1492,32 +1518,6 @@
       "urls": {
         "zh": "https://www.llmprice.site/models/model-quote-doubao-seedream-5-0-pro-image-6bdbd608d242",
         "en": "https://www.llmprice.site/en/models/model-quote-doubao-seedream-5-0-pro-image-6bdbd608d242"
-      }
-    },
-    {
-      "id": "model-quote-edit-image-5ff8ca78df6d",
-      "name": "Edit",
-      "developer": "未披露",
-      "modality": "image",
-      "hotness_score": 0,
-      "channel_count": 1,
-      "official_channel_count": 0,
-      "relay_channel_count": 1,
-      "latest_quote_date": "2026-11-13",
-      "official_best": null,
-      "overall_best": {
-        "currency": "CNY",
-        "reference_cost": "0.145000",
-        "input_per_1m_tokens": null,
-        "output_per_1m_tokens": null,
-        "provider": "302.AI",
-        "source_kind": "relay",
-        "is_estimated": false,
-        "updated_at": "2026-11-13"
-      },
-      "urls": {
-        "zh": "https://www.llmprice.site/models/model-quote-edit-image-5ff8ca78df6d",
-        "en": "https://www.llmprice.site/en/models/model-quote-edit-image-5ff8ca78df6d"
       }
     },
     {

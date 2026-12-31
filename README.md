@@ -7,9 +7,9 @@
 
 Daily open dataset of **LLM (text), image, and video API pricing** across official vendors, cloud hosts, and third-party relay providers, exported from **[LLMPrice — AI Inference Market](https://www.llmprice.site/en)**.
 
-- **Latest quote date**: `2026-12-31`
+- **Latest quote date**: `2027-01-01`
 - **Models in snapshot**: `75`
-- **USD/CNY reference rate: `6.6998` (published `2026-12-30T01:15:00Z`).**
+- **USD/CNY reference rate: `6.6988` (published `2026-12-31T01:15:00Z`).**
 - **Machine-readable files**: [`data/prices.json`](./data/prices.json) · [`data/prices.csv`](./data/prices.csv)
 
 ## Why this dataset is different
@@ -33,9 +33,9 @@ Reference workload: `10,000 input + 1,000 output tokens` (peak/list price). For 
 | Claude Sonnet 5.5 | $2 / $10 | ¥0.06 (est.) / ¥0.3 (est.) | 63 | [Compare](https://www.llmprice.site/en/models/model-quote-claude-sonnet-5-5-87d5a61c63c7) |
 | Claude Opus 5.5 | $4 / $20 | ¥0.1 (est.) / ¥0.52 (est.) | 64 | [Compare](https://www.llmprice.site/en/models/model-quote-claude-opus-5-5-52e1850acdda) |
 | Claude Haiku 5.5 | $0.1 / $0.5 | ¥0.01 / ¥0.03 | 61 | [Compare](https://www.llmprice.site/en/models/model-quote-claude-haiku-5-5-97040f8ec1d0) |
-| Gemini 4 Carbon | — | ¥0.08 (est.) / ¥0.4 (est.) | 98 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-4-carbon-fd340c10a676) |
+| Gemini 4 Carbon | — | ¥0.08 (est.) / ¥0.4 (est.) | 99 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-4-carbon-fd340c10a676) |
 | Gemini 4 Argon | $2 / $10 | ¥0.08 (est.) / ¥0.4 (est.) | 85 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-4-argon-cccda73bc7f5) |
-| Gemini 3.8 Flash | $0.75 / $3.75 | ¥0.06 / ¥0.28 | 114 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-3-8-flash-27eb418f2f06) |
+| Gemini 3.8 Flash | $0.75 / $3.75 | ¥0.06 / ¥0.28 | 115 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-3-8-flash-27eb418f2f06) |
 | Gemini 3.1 Pro | $2 / $12 | ¥0.08 (est.) / ¥0.48 (est.) | 60 | [Compare](https://www.llmprice.site/en/models/model-quote-gemini-3-1-pro-10ccaac64160) |
 | Grok 4.7 | $2 / $6 | ¥0.01 (est.) / ¥0.02 (est.) | 98 | [Compare](https://www.llmprice.site/en/models/model-quote-grok-4-7-c6643f05d2ef) |
 | DeepSeek V4 Pro | $0.66 / $1.98 | ¥0.01 (est.) / ¥0.02 (est.) | 61 | [Compare](https://www.llmprice.site/en/models/model-quote-deepseek-v4-pro-9d7c36fd7553) |
@@ -51,12 +51,12 @@ Reference workload: `1 generated image`.
 | Nano Banana Pro | $0.134000 | $0.050000 | 4 | [Compare](https://www.llmprice.site/en/models/model-quote-nano-banana-pro-image-de1b2d0e48f8) |
 | Nano Banana 2 | $0.067000 | $0.040000 | 4 | [Compare](https://www.llmprice.site/en/models/model-quote-nano-banana-2-image-365a30ed0734) |
 | doubao-seedream-5-0-260128 | — | ¥0.030000 | 4 | [Compare](https://www.llmprice.site/en/models/model-quote-doubao-seedream-5-0-260128-image-fefdcf24ebb1) |
+| gemini-nano-banana-2.1 | — | ¥0.009502 | 30 | [Compare](https://www.llmprice.site/en/models/model-auto-7910db247d41d444a9a8) |
 | aigc-image-kling-3.0 | — | ¥0.308100 | 1 | [Compare](https://www.llmprice.site/en/models/model-quote-aigc-image-kling-3-0-image-396ecdadf8b0) |
 | AnyShoot ReplaceImage | — | ¥0.906300 | 1 | [Compare](https://www.llmprice.site/en/models/model-quote-anyshoot-replaceimage-image-8a9a40fd6761) |
 | AnyShoot ReplaceImage V3 | — | ¥0.906300 | 1 | [Compare](https://www.llmprice.site/en/models/model-quote-anyshoot-replaceimage-v3-image-07b0405776e2) |
 | baidubce-irag-1.0 | — | ¥0.362500 | 1 | [Compare](https://www.llmprice.site/en/models/model-quote-baidubce-irag-1-0-image-7df9a286e7fa) |
 | cogview-4-250304 | — | ¥0.072500 | 1 | [Compare](https://www.llmprice.site/en/models/model-quote-cogview-4-250304-image-1c25f7c6bb40) |
-| cogview-4 | — | ¥0.072500 | 1 | [Compare](https://www.llmprice.site/en/models/model-quote-cogview-4-image-8c13758ede85) |
 
 ## Top Video Generation API Pricing
 

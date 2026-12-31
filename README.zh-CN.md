@@ -7,9 +7,9 @@
 
 本仓库每日自动导出 **[LLMPrice 大模型价格排行榜](https://www.llmprice.site/)** 的公开可溯源报价数据，涵盖主流文本大模型（LLM）、图像生成模型与视频生成模型的**官方直连渠道与第三方中转渠道**价格。
 
-- **最新报价日期**：`2026-12-31`
+- **最新报价日期**：`2027-01-01`
 - **快照收录热门模型数**：`75`（完整目录见 [在线模型比价页](https://www.llmprice.site/models)）
-- **USD/CNY 参考汇率：`6.6998`（发布于 `2026-12-30T01:15:00Z`）**
+- **USD/CNY 参考汇率：`6.6988`（发布于 `2026-12-31T01:15:00Z`）**
 - **数据文件**：[`data/prices.json`](./data/prices.json) · [`data/prices.csv`](./data/prices.csv)
 
 ## 数据特点
@@ -33,9 +33,9 @@
 | Claude Sonnet 5.5 | $2 / $10 | ¥0.06 (估算) / ¥0.3 (估算) | 63 | [查看明细](https://www.llmprice.site/models/model-quote-claude-sonnet-5-5-87d5a61c63c7) |
 | Claude Opus 5.5 | $4 / $20 | ¥0.1 (估算) / ¥0.52 (估算) | 64 | [查看明细](https://www.llmprice.site/models/model-quote-claude-opus-5-5-52e1850acdda) |
 | Claude Haiku 5.5 | $0.1 / $0.5 | ¥0.01 / ¥0.03 | 61 | [查看明细](https://www.llmprice.site/models/model-quote-claude-haiku-5-5-97040f8ec1d0) |
-| Gemini 4 Carbon | — | ¥0.08 (估算) / ¥0.4 (估算) | 98 | [查看明细](https://www.llmprice.site/models/model-quote-gemini-4-carbon-fd340c10a676) |
+| Gemini 4 Carbon | — | ¥0.08 (估算) / ¥0.4 (估算) | 99 | [查看明细](https://www.llmprice.site/models/model-quote-gemini-4-carbon-fd340c10a676) |
 | Gemini 4 Argon | $2 / $10 | ¥0.08 (估算) / ¥0.4 (估算) | 85 | [查看明细](https://www.llmprice.site/models/model-quote-gemini-4-argon-cccda73bc7f5) |
-| Gemini 3.8 Flash | $0.75 / $3.75 | ¥0.06 / ¥0.28 | 114 | [查看明细](https://www.llmprice.site/models/model-quote-gemini-3-8-flash-27eb418f2f06) |
+| Gemini 3.8 Flash | $0.75 / $3.75 | ¥0.06 / ¥0.28 | 115 | [查看明细](https://www.llmprice.site/models/model-quote-gemini-3-8-flash-27eb418f2f06) |
 | Gemini 3.1 Pro | $2 / $12 | ¥0.08 (估算) / ¥0.48 (估算) | 60 | [查看明细](https://www.llmprice.site/models/model-quote-gemini-3-1-pro-10ccaac64160) |
 | Grok 4.7 | $2 / $6 | ¥0.01 (估算) / ¥0.02 (估算) | 98 | [查看明细](https://www.llmprice.site/models/model-quote-grok-4-7-c6643f05d2ef) |
 | DeepSeek V4 Pro | $0.66 / $1.98 | ¥0.01 (估算) / ¥0.02 (估算) | 61 | [查看明细](https://www.llmprice.site/models/model-quote-deepseek-v4-pro-9d7c36fd7553) |
@@ -51,12 +51,12 @@
 | Nano Banana Pro | $0.134000 | $0.050000 | 4 | [查看明细](https://www.llmprice.site/models/model-quote-nano-banana-pro-image-de1b2d0e48f8) |
 | Nano Banana 2 | $0.067000 | $0.040000 | 4 | [查看明细](https://www.llmprice.site/models/model-quote-nano-banana-2-image-365a30ed0734) |
 | doubao-seedream-5-0-260128 | — | ¥0.030000 | 4 | [查看明细](https://www.llmprice.site/models/model-quote-doubao-seedream-5-0-260128-image-fefdcf24ebb1) |
+| gemini-nano-banana-2.1 | — | ¥0.009502 | 30 | [查看明细](https://www.llmprice.site/models/model-auto-7910db247d41d444a9a8) |
 | aigc-image-kling-3.0 | — | ¥0.308100 | 1 | [查看明细](https://www.llmprice.site/models/model-quote-aigc-image-kling-3-0-image-396ecdadf8b0) |
 | AnyShoot ReplaceImage | — | ¥0.906300 | 1 | [查看明细](https://www.llmprice.site/models/model-quote-anyshoot-replaceimage-image-8a9a40fd6761) |
 | AnyShoot ReplaceImage V3 | — | ¥0.906300 | 1 | [查看明细](https://www.llmprice.site/models/model-quote-anyshoot-replaceimage-v3-image-07b0405776e2) |
 | baidubce-irag-1.0 | — | ¥0.362500 | 1 | [查看明细](https://www.llmprice.site/models/model-quote-baidubce-irag-1-0-image-7df9a286e7fa) |
 | cogview-4-250304 | — | ¥0.072500 | 1 | [查看明细](https://www.llmprice.site/models/model-quote-cogview-4-250304-image-1c25f7c6bb40) |
-| cogview-4 | — | ¥0.072500 | 1 | [查看明细](https://www.llmprice.site/models/model-quote-cogview-4-image-8c13758ede85) |
 
 ## 热门视频生成模型 API 价格
 
