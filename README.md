@@ -7,7 +7,7 @@
 
 Daily open dataset of **LLM (text), image, and video API pricing** across official vendors, cloud hosts, and third-party relay providers, exported from **[LLMPrice — AI Inference Market](https://www.llmprice.site/en)**.
 
-- **Latest quote date**: `2027-01-01`
+- **Latest quote date**: `2027-01-02`
 - **Models in snapshot**: `75`
 - **USD/CNY reference rate: `6.6988` (published `2026-12-31T01:15:00Z`).**
 - **Machine-readable files**: [`data/prices.json`](./data/prices.json) · [`data/prices.csv`](./data/prices.csv)
@@ -51,12 +51,12 @@ Reference workload: `1 generated image`.
 | Nano Banana Pro | $0.134000 | $0.050000 | 4 | [Compare](https://www.llmprice.site/en/models/model-quote-nano-banana-pro-image-de1b2d0e48f8) |
 | Nano Banana 2 | $0.067000 | $0.040000 | 4 | [Compare](https://www.llmprice.site/en/models/model-quote-nano-banana-2-image-365a30ed0734) |
 | doubao-seedream-5-0-260128 | — | ¥0.030000 | 4 | [Compare](https://www.llmprice.site/en/models/model-quote-doubao-seedream-5-0-260128-image-fefdcf24ebb1) |
+| gemini-nano-banana-3 | — | ¥0.037500 | 6 | [Compare](https://www.llmprice.site/en/models/model-auto-40a30aaf079e3ea3607e) |
 | gemini-nano-banana-2.1 | — | ¥0.009502 | 30 | [Compare](https://www.llmprice.site/en/models/model-auto-7910db247d41d444a9a8) |
 | aigc-image-kling-3.0 | — | ¥0.308100 | 1 | [Compare](https://www.llmprice.site/en/models/model-quote-aigc-image-kling-3-0-image-396ecdadf8b0) |
 | AnyShoot ReplaceImage | — | ¥0.906300 | 1 | [Compare](https://www.llmprice.site/en/models/model-quote-anyshoot-replaceimage-image-8a9a40fd6761) |
 | AnyShoot ReplaceImage V3 | — | ¥0.906300 | 1 | [Compare](https://www.llmprice.site/en/models/model-quote-anyshoot-replaceimage-v3-image-07b0405776e2) |
 | baidubce-irag-1.0 | — | ¥0.362500 | 1 | [Compare](https://www.llmprice.site/en/models/model-quote-baidubce-irag-1-0-image-7df9a286e7fa) |
-| cogview-4-250304 | — | ¥0.072500 | 1 | [Compare](https://www.llmprice.site/en/models/model-quote-cogview-4-250304-image-1c25f7c6bb40) |
 
 ## Top Video Generation API Pricing
 

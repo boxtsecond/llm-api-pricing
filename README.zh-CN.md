@@ -7,7 +7,7 @@
 
 本仓库每日自动导出 **[LLMPrice 大模型价格排行榜](https://www.llmprice.site/)** 的公开可溯源报价数据，涵盖主流文本大模型（LLM）、图像生成模型与视频生成模型的**官方直连渠道与第三方中转渠道**价格。
 
-- **最新报价日期**：`2027-01-01`
+- **最新报价日期**：`2027-01-02`
 - **快照收录热门模型数**：`75`（完整目录见 [在线模型比价页](https://www.llmprice.site/models)）
 - **USD/CNY 参考汇率：`6.6988`（发布于 `2026-12-31T01:15:00Z`）**
 - **数据文件**：[`data/prices.json`](./data/prices.json) · [`data/prices.csv`](./data/prices.csv)
@@ -51,12 +51,12 @@
 | Nano Banana Pro | $0.134000 | $0.050000 | 4 | [查看明细](https://www.llmprice.site/models/model-quote-nano-banana-pro-image-de1b2d0e48f8) |
 | Nano Banana 2 | $0.067000 | $0.040000 | 4 | [查看明细](https://www.llmprice.site/models/model-quote-nano-banana-2-image-365a30ed0734) |
 | doubao-seedream-5-0-260128 | — | ¥0.030000 | 4 | [查看明细](https://www.llmprice.site/models/model-quote-doubao-seedream-5-0-260128-image-fefdcf24ebb1) |
+| gemini-nano-banana-3 | — | ¥0.037500 | 6 | [查看明细](https://www.llmprice.site/models/model-auto-40a30aaf079e3ea3607e) |
 | gemini-nano-banana-2.1 | — | ¥0.009502 | 30 | [查看明细](https://www.llmprice.site/models/model-auto-7910db247d41d444a9a8) |
 | aigc-image-kling-3.0 | — | ¥0.308100 | 1 | [查看明细](https://www.llmprice.site/models/model-quote-aigc-image-kling-3-0-image-396ecdadf8b0) |
 | AnyShoot ReplaceImage | — | ¥0.906300 | 1 | [查看明细](https://www.llmprice.site/models/model-quote-anyshoot-replaceimage-image-8a9a40fd6761) |
 | AnyShoot ReplaceImage V3 | — | ¥0.906300 | 1 | [查看明细](https://www.llmprice.site/models/model-quote-anyshoot-replaceimage-v3-image-07b0405776e2) |
 | baidubce-irag-1.0 | — | ¥0.362500 | 1 | [查看明细](https://www.llmprice.site/models/model-quote-baidubce-irag-1-0-image-7df9a286e7fa) |
-| cogview-4-250304 | — | ¥0.072500 | 1 | [查看明细](https://www.llmprice.site/models/model-quote-cogview-4-250304-image-1c25f7c6bb40) |
 
 ## 热门视频生成模型 API 价格
 
